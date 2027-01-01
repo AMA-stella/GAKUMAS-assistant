@@ -227,15 +227,23 @@ window.GAKUMAS_DATA.idols=[
     "name": "倉本千奈",
     "kana": "",
     "pIdol": "ガラクタロード",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "effect": "未確認",
+    "plan": "アノマリー",
+    "rarity": "SSR",
+    "effect": "全力",
     "color": "#a6dfc7",
     "dark": "#376a5a",
     "initial": "倉",
     "source": "学マス徹底攻略 Pアイドル一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "acquisition": "フェス限定",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/garakutarodo-kuramotochina/",
+    "skillCards": [
+      "なにかを続ける尊さ",
+      "わずかずつの歩み"
+    ],
+    "skillCard": "なにかを続ける尊さ／わずかずつの歩み",
+    "pItem": "夢見る輝き"
   },
   {
     "id": "tsubame-13",
