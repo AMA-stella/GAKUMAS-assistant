@@ -709,6 +709,31 @@ window.GAKUMAS_DATA.idealDecks={
       "confidence": "source-listed",
       "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=2005.2142.2094.2039.1886.1993&idol=2909",
       "sourceNote": "月村手毬の評価ページ内「おすすめサポカ編成（HIF）」を参照。"
+    },
+    {
+      "id": "ideal-rinami-sugarflavor-hif",
+      "idolId": "rinami-31",
+      "idolName": "〖SUGAR FLAVOR〗姫崎莉波",
+      "scenario": "H.I.F",
+      "cards": [
+        "support-056",
+        "support-013",
+        "support-064",
+        "support-039",
+        "support-054",
+        "support-041"
+      ],
+      "cardNames": [
+        "放っておけない気になる子",
+        "もうすぐ本番ですね",
+        "よくやったな、倉本。",
+        "なぜこんなところにッ！？",
+        "いつまでも続けばいいのに",
+        "メリクリ、おねーちゃん♪"
+      ],
+      "confidence": "source-listed",
+      "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=1984.2142.1960.2049.1993.2042&idol=2954",
+      "note": "攻略ページ掲載の理想編成。"
     }
   ]
 };

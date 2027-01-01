@@ -628,15 +628,22 @@ window.GAKUMAS_DATA.idols=[
     "name": "姫崎莉波",
     "kana": "",
     "pIdol": "SUGAR FLAVOR",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "effect": "未確認",
+    "plan": "アノマリー",
+    "rarity": "SSR",
+    "effect": "強気",
     "color": "#f0a7b7",
     "dark": "#714252",
     "initial": "姫",
     "source": "学マス徹底攻略 Pアイドル一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "acquisition": "ユニット限定",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/sugar-flavor-himesakirinami/",
+    "skillCards": [
+      "甘く溶ける心"
+    ],
+    "skillCard": "甘く溶ける心",
+    "pItem": "揺れ動く想い"
   },
   {
     "id": "mao-32",
