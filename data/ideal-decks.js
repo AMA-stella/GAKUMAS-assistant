@@ -180,6 +180,31 @@ window.GAKUMAS_DATA.idealDecks={
       "confidence": "source-listed",
       "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=2142.1975.1857.2002.1993.215&idol=5954",
       "note": "攻略ページ掲載の理想編成。カード性能・ゲーム内効果の完全な再計算は行わない。"
+    },
+    {
+      "id": "ideal-mao-anbaransu",
+      "idolId": "mao-2",
+      "idolName": "〖アンバランス〗有村麻央",
+      "scenario": "未確認",
+      "cards": [
+        "support-056",
+        "support-041",
+        "support-013",
+        "support-039",
+        "support-064",
+        "support-054"
+      ],
+      "cardNames": [
+        "放っておけない気になる子",
+        "メリクリ、おねーちゃん♪",
+        "もうすぐ本番ですね",
+        "なぜこんなところにッ！？",
+        "よくやったな、倉本。",
+        "いつまでも続けばいいのに"
+      ],
+      "confidence": "source-listed",
+      "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=1984.2042.2142.2049.1960.1993&idol=5583",
+      "note": "攻略ページ掲載の理想編成。シナリオはページ上で明示されていないため未確認。"
     }
   ]
 };
