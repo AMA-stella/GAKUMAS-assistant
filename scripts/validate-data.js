@@ -30,6 +30,20 @@ for (const card of data.supportCards) {
     assert.ok(card.detailUrl && card.verifiedAt, "Verified support card must include detailUrl and verifiedAt: " + card.name);
   }
 }
+const readme = fs.readFileSync("README.md", "utf8");
+const verifiedSupportCount = data.supportCards.filter(card => card.abilities?.length).length;
+assert.ok(readme.includes("性能・アビリティ確認済み" + verifiedSupportCount + "枚"), "README verified support card count must match data");
+assert.ok(readme.includes("性能確認" + verifiedSupportCount + "/220枚"), "README support card progress must match data");
+for (const deck of data.idealDecks?.decks || []) {
+  assert.ok(deck.sourceUrl, "Ideal deck must include a source URL: " + deck.id);
+  if (deck.cardNames) {
+    assert.equal(deck.cardNames.length, 6, "Ideal deck must include six card names: " + deck.id);
+    deck.cards.forEach((id, index) => {
+      const card = data.supportCards.find(item => item.id === id);
+      assert.equal(card?.name, deck.cardNames[index], "Ideal deck card name must match catalog: " + deck.id);
+    });
+  }
+}
 new Function(fs.readFileSync("app.js", "utf8"));
 const html = fs.readFileSync("index.html", "utf8");
 const appIndex = html.indexOf('src="./app.js"');
