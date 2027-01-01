@@ -1,4 +1,4 @@
-/* Source-attributed reference decks. One source-verified deck currently indexed. */
+/* Source-attributed reference decks. */
 window.GAKUMAS_DATA=window.GAKUMAS_DATA||{};
 window.GAKUMAS_DATA.idealDecks={
   "schemaVersion": 1,
@@ -30,6 +30,56 @@ window.GAKUMAS_DATA.idealDecks={
       ],
       "confidence": "source-listed",
       "note": "攻略ページ掲載の理想編成。カード性能・ゲーム内効果の完全な再計算は行わない。"
+    },
+    {
+      "id": "ideal-source-2",
+      "idolId": "hiro-60",
+      "idolName": "〖ミラクルナナウ(ﾟ∀ﾟ)！〗篠澤広",
+      "scenario": "未確認",
+      "cards": [
+        "support-056",
+        "support-050",
+        "support-039",
+        "support-064",
+        "support-054",
+        "support-041"
+      ],
+      "cardNames": [
+        "放っておけない気になる子",
+        "ｖギャルピーーースッｖ",
+        "なぜこんなところにッ！？",
+        "よくやったな、倉本。",
+        "いつまでも続けばいいのに",
+        "メリクリ、おねーちゃん♪"
+      ],
+      "confidence": "source-listed",
+      "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=1984.2008.2049.1960.1993.2042&idol=2733",
+      "note": "攻略サイトのサポカ編成シミュレーターに表示された理想編成。シナリオはページ上で特定できないため未確認。"
+    },
+    {
+      "id": "ideal-source-3",
+      "idolId": "saki-27",
+      "idolName": "〖ガラクタロード〗花海咲季",
+      "scenario": "未確認",
+      "cards": [
+        "support-056",
+        "support-013",
+        "support-064",
+        "support-039",
+        "support-054",
+        "support-202"
+      ],
+      "cardNames": [
+        "放っておけない気になる子",
+        "もうすぐ本番ですね",
+        "よくやったな、倉本。",
+        "なぜこんなところにッ！？",
+        "いつまでも続けばいいのに",
+        "ふわふわでワクワク"
+      ],
+      "confidence": "source-listed",
+      "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=1984.2142.1960.2049.1993.215&idol=2982",
+      "note": "攻略サイトのサポカ編成シミュレーターに表示された理想編成。シナリオはページ上で特定できないため未確認。"
     }
   ]
 };
