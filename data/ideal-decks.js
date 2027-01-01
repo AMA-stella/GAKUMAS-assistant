@@ -509,6 +509,31 @@ window.GAKUMAS_DATA.idealDecks={
       "confidence": "source-listed",
       "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=1975.2142.1993.2002.215.2106&idol=3043",
       "note": "攻略ページ掲載の理想編成。"
+    },
+    {
+      "id": "ideal-mao-shirube-hif",
+      "idolId": "mao-21",
+      "idolName": "〖標〗有村麻央",
+      "scenario": "H.I.F",
+      "cards": [
+        "support-013",
+        "support-059",
+        "support-095",
+        "support-052",
+        "support-054",
+        "support-202"
+      ],
+      "cardNames": [
+        "もうすぐ本番ですね",
+        "いつも頑張ってるね。",
+        "あっちも行きたいですわ！",
+        "おい、来てやったぞ！",
+        "いつまでも続けばいいのに",
+        "ふわふわでワクワク"
+      ],
+      "confidence": "source-listed",
+      "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=2142.1975.1857.2002.1993.215&idol=3036",
+      "note": "攻略ページ掲載の理想編成。"
     }
   ]
 };

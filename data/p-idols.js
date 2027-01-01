@@ -435,15 +435,22 @@ window.GAKUMAS_DATA.idols=[
     "name": "有村麻央",
     "kana": "",
     "pIdol": "標",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "effect": "未確認",
+    "plan": "センス",
+    "rarity": "SSR",
+    "effect": "好調",
     "color": "#b7a5ef",
     "dark": "#4e416f",
     "initial": "有",
     "source": "学マス徹底攻略 Pアイドル一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "acquisition": "恒常",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/shirube-arimuramao/",
+    "skillCards": [
+      "受け止める光"
+    ],
+    "skillCard": "受け止める光",
+    "pItem": "憧れの標"
   },
   {
     "id": "china-22",
