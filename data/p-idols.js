@@ -569,45 +569,66 @@ window.GAKUMAS_DATA.idols=[
     "name": "花海佑芽",
     "kana": "",
     "pIdol": "GO MY WAY!!",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "effect": "未確認",
+    "plan": "ロジック",
+    "rarity": "SSR",
+    "effect": "好印象",
     "color": "#f2a17f",
     "dark": "#714b3d",
     "initial": "花",
     "source": "学マス徹底攻略 Pアイドル一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "acquisition": "ライブツアー限定",
+    "skillCards": [
+      "これぞアイドル！"
+    ],
+    "skillCard": "これぞアイドル！",
+    "pItem": "アイドル博士の必需品",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/go-my-way-hanamiume/"
   },
   {
     "id": "saki-29",
     "name": "花海咲季",
     "kana": "",
     "pIdol": "GO MY WAY!!",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "effect": "未確認",
+    "plan": "センス",
+    "rarity": "SSR",
+    "effect": "好調",
     "color": "#f3a0c5",
     "dark": "#69405d",
     "initial": "花",
     "source": "学マス徹底攻略 Pアイドル一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "acquisition": "配布",
+    "skillCards": [
+      "伝説への挑戦"
+    ],
+    "skillCard": "伝説への挑戦",
+    "pItem": "ふらいとライオン",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/go-my-way-hanamisaki/"
   },
   {
     "id": "kotone-30",
     "name": "藤田ことね",
     "kana": "",
     "pIdol": "GO MY WAY!!",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "effect": "未確認",
+    "plan": "アノマリー",
+    "rarity": "SSR",
+    "effect": "全力",
     "color": "#f2cf83",
     "dark": "#765332",
     "initial": "藤",
     "source": "学マス徹底攻略 Pアイドル一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "acquisition": "ライブツアー限定",
+    "skillCards": [
+      "弱気じゃいられない！"
+    ],
+    "skillCard": "弱気じゃいられない！",
+    "pItem": "あこがれチャージャー",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/go-my-way-fujitakotone/"
   },
   {
     "id": "rinami-31",

@@ -634,6 +634,81 @@ window.GAKUMAS_DATA.idealDecks={
       "confidence": "source-listed",
       "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=1975.2142.1993.2002.1857.215&idol=3019",
       "note": "攻略ページ掲載の理想編成。"
+    },
+    {
+      "id": "ideal-saki-go-my-way-hif",
+      "idolId": "saki-29",
+      "idolName": "〖GO MY WAY!!〗花海咲季",
+      "scenario": "H.I.F",
+      "cards": [
+        "support-013",
+        "support-059",
+        "support-095",
+        "support-052",
+        "support-054",
+        "support-202"
+      ],
+      "cardNames": [
+        "もうすぐ本番ですね",
+        "いつも頑張ってるね。",
+        "あっちも行きたいですわ！",
+        "おい、来てやったぞ！",
+        "いつまでも続けばいいのに",
+        "ふわふわでワクワク"
+      ],
+      "confidence": "source-listed",
+      "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=2142.1975.1857.2002.1993.215&idol=2968",
+      "sourceNote": "花海咲季の評価ページ内「おすすめサポカ編成（HIF）」を参照。"
+    },
+    {
+      "id": "ideal-ume-go-my-way-hif",
+      "idolId": "ume-28",
+      "idolName": "〖GO MY WAY!!〗花海佑芽",
+      "scenario": "H.I.F",
+      "cards": [
+        "support-051",
+        "support-019",
+        "support-026",
+        "support-042",
+        "support-086",
+        "support-054"
+      ],
+      "cardNames": [
+        "おっと、危ないよ",
+        "次の曲は～ッあの曲だ！！",
+        "上かッ！！",
+        "やっと見つけたぞ！",
+        "そろそろ焼けたかな？",
+        "いつまでも続けばいいのに"
+      ],
+      "confidence": "source-listed",
+      "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=2005.2122.2094.2039.1886.1993&idol=2975",
+      "sourceNote": "花海佑芽の評価ページ内「おすすめサポカ編成（HIF）」を参照。"
+    },
+    {
+      "id": "ideal-kotone-go-my-way-hif",
+      "idolId": "kotone-30",
+      "idolName": "〖GO MY WAY!!〗藤田ことね",
+      "scenario": "H.I.F",
+      "cards": [
+        "support-056",
+        "support-013",
+        "support-064",
+        "support-039",
+        "support-054",
+        "support-041"
+      ],
+      "cardNames": [
+        "放っておけない気になる子",
+        "もうすぐ本番ですね",
+        "よくやったな、倉本。",
+        "なぜこんなところにッ！？",
+        "いつまでも続けばいいのに",
+        "メリクリ、おねーちゃん♪"
+      ],
+      "confidence": "source-listed",
+      "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=1984.2142.1960.2049.1993.2042&idol=2961",
+      "sourceNote": "藤田ことねの評価ページ内「おすすめサポカ編成（HIF）」を参照。"
     }
   ]
 };
