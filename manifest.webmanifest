@@ -1,0 +1,1 @@
+{"name":"GAKUMAS Assistant","short_name":"GAKUMAS","description":"学園アイドルマスターの非公式育成サポートツール","start_url":"./","display":"standalone","background_color":"#121221","theme_color":"#17162b","icons":[{"src":"./assets/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
