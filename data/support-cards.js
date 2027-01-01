@@ -225,13 +225,24 @@ window.GAKUMAS_DATA.supportCards=[
   {
     "id": "support-013",
     "name": "もうすぐ本番ですね",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
+    "type": "ビジュアル",
+    "plan": "フリー",
+    "rarity": "SSR",
+    "acquisition": "フェス限定",
     "source": "学マス徹底攻略 サポートカード一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "pItem": "素敵なお仕事",
+    "pItemEffect": "スキルカードチェンジ時、Vi400以上でVi+25・体力回復2（3回）",
+    "abilities": [
+      "最大体力+9（無凸+6）",
+      "Vi SPレッスン終了時体力回復7（無凸+5）",
+      "スキルカードサポート発生率+100%（無凸+66.1%）",
+      "「基本」を含むスキルカードチェンジ時Vi+39（無凸+27・3回）",
+      "試験終了時、スキルカード15枚以上でVi+37（無凸+26・5回）",
+      "イベントによるパラメータ上昇+100%（無凸+50%）"
+    ],
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/mousuguhonbandesune/"
   },
   {
     "id": "support-014",
@@ -654,13 +665,24 @@ window.GAKUMAS_DATA.supportCards=[
   {
     "id": "support-052",
     "name": "おい、来てやったぞ！",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
+    "type": "ダンス",
+    "plan": "センス",
+    "rarity": "SSR",
+    "acquisition": "恒常",
     "source": "学マス徹底攻略 サポートカード一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "pItem": "ピークタイムフラッグ",
+    "pItemEffect": "集中効果のスキルカード獲得時、Da700以上でDa+20・体力回復5（3回）",
+    "abilities": [
+      "初期Da+65（無凸+52）",
+      "Da SPレッスン発生率+28%（無凸+21%）",
+      "スキルカードサポート発生率+100%（無凸+66.1%）",
+      "Da SPレッスン終了時Da+17（無凸+13）",
+      "Pドリンク獲得時Da+5（無凸+4）",
+      "イベントによるパラメータ上昇+100%（無凸+50%）"
+    ],
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/oi-kiteyattazo/"
   },
   {
     "id": "support-053",
@@ -676,13 +698,24 @@ window.GAKUMAS_DATA.supportCards=[
   {
     "id": "support-054",
     "name": "いつまでも続けばいいのに",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
+    "type": "ダンス",
+    "plan": "フリー",
+    "rarity": "SSR",
+    "acquisition": "ユニット限定",
     "source": "学マス徹底攻略 サポートカード一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "skillCard": "夏夜に咲く思い出",
+    "skillCardEffect": "眠気を除外、スキルカード使用数追加+1、以降5回使用ごとにパラメータ+4",
+    "abilities": [
+      "Daパラメータボーナス+8.5%（無凸+6.5%）",
+      "Pドリンク獲得時Da+5（無凸+4）",
+      "スキルカードサポート発生率+100%（無凸+66.1%）",
+      "Da SPレッスン終了時Da+17（無凸+13）",
+      "SSRスキルカード獲得時Da+6（無凸+5）",
+      "イベントによるパラメータ上昇+100%（無凸+50%）"
+    ],
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/itsumademotsuzukebaiinoni/"
   },
   {
     "id": "support-055",
@@ -731,13 +764,24 @@ window.GAKUMAS_DATA.supportCards=[
   {
     "id": "support-059",
     "name": "いつも頑張ってるね。",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
+    "type": "ビジュアル",
+    "plan": "センス",
+    "rarity": "SSR",
+    "acquisition": "恒常",
     "source": "学マス徹底攻略 サポートカード一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "pItem": "包まれるやさしさ",
+    "pItemEffect": "Viレッスン中、好調10ターン以上で絶好調4ターン・元気+10（1回）",
+    "abilities": [
+      "Viパラメータボーナス+8.5%（無凸+6.5%）",
+      "スキルカード削除時Vi+11（無凸+8）",
+      "スキルカードサポート発生率+100%（無凸+66.1%）",
+      "Vi SPレッスン終了時Vi+17（無凸+13）",
+      "Pドリンク獲得時Vi+5（無凸+4）",
+      "イベントによるパラメータ上昇+100%（無凸+50%）"
+    ],
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/itsumoganbatterune/"
   },
   {
     "id": "support-060",
@@ -1127,13 +1171,24 @@ window.GAKUMAS_DATA.supportCards=[
   {
     "id": "support-095",
     "name": "あっちも行きたいですわ！",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
+    "type": "ダンス",
+    "plan": "センス",
+    "rarity": "SSR",
+    "acquisition": "恒常",
     "source": "学マス徹底攻略 サポートカード一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "pItem": "ほっこりまんぷく",
+    "pItemEffect": "好調効果のスキルカード獲得時、Da200以上でランダムなSR以上のPドリンク獲得（4回）",
+    "abilities": [
+      "初期Da+65（無凸+52）",
+      "Da SPレッスン発生率+28%（無凸+21%）",
+      "スキルカードサポート発生率+100%（無凸+66.1%）",
+      "Da SPレッスン終了時Da+17（無凸+13）",
+      "アクティブスキルカード獲得時Da+3（無凸+2）",
+      "イベントによるパラメータ上昇+100%（無凸+50%）"
+    ],
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/atchimoikitaidesuwa/"
   },
   {
     "id": "support-096",
@@ -2304,13 +2359,24 @@ window.GAKUMAS_DATA.supportCards=[
   {
     "id": "support-202",
     "name": "ふわふわでワクワク",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
+    "type": "ダンス",
+    "plan": "フリー",
+    "rarity": "SR",
+    "acquisition": "恒常",
     "source": "学マス徹底攻略 サポートカード一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "pItem": "ふわふわでもこもこ",
+    "pItemEffect": "ダンスSPレッスン終了時、ランダムなPドリンクを2つ獲得",
+    "abilities": [
+      "Daパラメータボーナス+6.4%（無凸+4.4%）",
+      "Da SPレッスン発生率+21%（無凸+10.5%）",
+      "スキルカードサポート発生率+100%（無凸+59.2%）",
+      "Da SPレッスン終了時Da+13（無凸+7）",
+      "試験終了時Da+17（無凸+9・2回）",
+      "イベントによるパラメータ上昇+100%（無凸+50%）"
+    ],
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/fuwafuwadewakuwaku/"
   },
   {
     "id": "support-203",
