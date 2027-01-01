@@ -205,6 +205,31 @@ window.GAKUMAS_DATA.idealDecks={
       "confidence": "source-listed",
       "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=1984.2042.2142.2049.1960.1993&idol=5583",
       "note": "攻略ページ掲載の理想編成。シナリオはページ上で明示されていないため未確認。"
+    },
+    {
+      "id": "ideal-tsubame-anbaransu-hif",
+      "idolId": "tsubame-13",
+      "idolName": "〖アンバランス〗雨夜燕",
+      "scenario": "H.I.F",
+      "cards": [
+        "support-013",
+        "support-059",
+        "support-052",
+        "support-038",
+        "support-054",
+        "support-202"
+      ],
+      "cardNames": [
+        "もうすぐ本番ですね",
+        "いつも頑張ってるね。",
+        "おい、来てやったぞ！",
+        "自分と向き合う時間だ",
+        "いつまでも続けばいいのに",
+        "ふわふわでワクワク"
+      ],
+      "confidence": "source-listed",
+      "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=2142.1975.2002.2052.1993.215&idol=5553",
+      "note": "攻略ページ掲載の理想編成。カード性能・ゲーム内効果の完全な再計算は行わない。"
     }
   ]
 };
