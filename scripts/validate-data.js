@@ -74,6 +74,25 @@ for (const mutate of [
 const legacyBackup = inspectBackupPayload({ format: "gakumas-assistant-backup", version: 1, state: { history: [], cards: [], decks: [] } });
 assert.equal(legacyBackup.counts.performanceEntries, 0, "legacy backups without optional inventories remain valid");
 
+
+const commitStart=appSource.indexOf("function commitBackupRestore(");
+const commitEnd=appSource.indexOf("\\nfunction restoreBackup(",commitStart);
+assert.ok(commitStart>=0&&commitEnd>commitStart,"backup restore commit helper must exist");
+const commitBackupRestore=vm.runInNewContext(appSource.slice(commitStart,commitEnd)+"\\ncommitBackupRestore",{});
+const liveState={plv:10,history:[{id:"old"}]};
+const incoming={state:{plv:20,history:[{id:"new"}]}};
+const failingStorage={setItem(){throw new Error("quota exceeded")}};
+assert.throws(()=>commitBackupRestore(incoming,liveState,failingStorage,"key"),/quota exceeded/);
+assert.equal(liveState.plv,10,"storage failure must not mutate current settings");
+assert.equal(liveState.history[0].id,"old","storage failure must preserve current history");
+let saved="";
+const workingState={plv:10,history:[{id:"old"}]};
+const workingStorage={setItem(key,value){assert.equal(key,"key");saved=value;}};
+commitBackupRestore(incoming,workingState,workingStorage,"key");
+assert.equal(workingState.plv,20,"successful restore applies settings");
+assert.equal(workingState.history[0].id,"new","successful restore applies history");
+assert.equal(JSON.parse(saved).plv,20,"successful restore persists before returning");
+
 new Function(appSource);
 const helperStart = appSource.indexOf("function buildInventoryImportDraft(");
 const helperEnd = appSource.indexOf("\nconst importInventoryCsv=", helperStart);
