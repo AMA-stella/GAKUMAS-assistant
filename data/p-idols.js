@@ -413,15 +413,22 @@ window.GAKUMAS_DATA.idols=[
     "name": "紫雲清夏",
     "kana": "",
     "pIdol": "標",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "effect": "未確認",
+    "plan": "センス",
+    "rarity": "SSR",
+    "effect": "集中",
     "color": "#f0a7b7",
     "dark": "#714252",
     "initial": "紫",
     "source": "学マス徹底攻略 Pアイドル一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "acquisition": "恒常",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/shirube-shiunsumika/",
+    "skillCards": [
+      "応えたい気持ち"
+    ],
+    "skillCard": "応えたい気持ち",
+    "pItem": "勇気の標"
   },
   {
     "id": "mao-21",
@@ -616,23 +623,15 @@ window.GAKUMAS_DATA.idols=[
     "name": "葛城リーリヤ",
     "kana": "",
     "pIdol": "ガラクタロード",
-    "plan": "ロジック",
-    "rarity": "SSR",
-    "effect": "やる気",
+    "plan": "未確認",
+    "rarity": "未確認",
+    "effect": "未確認",
     "color": "#c8c8ed",
     "dark": "#55516e",
     "initial": "葛",
     "source": "学マス徹底攻略 Pアイドル一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/",
-    "verifiedAt": "2027-01-01",
-    "acquisition": "フェス限定",
-    "skillCards": [
-      "わたしを支える言葉",
-      "理想に手が届く日まで"
-    ],
-    "skillCard": "わたしを支える言葉／理想に手が届く日まで",
-    "pItem": "強い意志の輝き",
-    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/garakutarodo-katsuragiririya/"
+    "verifiedAt": "2027-01-01"
   },
   {
     "id": "hiro-34",
