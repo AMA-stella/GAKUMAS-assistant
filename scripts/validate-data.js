@@ -76,7 +76,7 @@ assert.equal(legacyBackup.counts.performanceEntries, 0, "legacy backups without 
 
 
 const commitStart=appSource.indexOf("function commitBackupRestore(");
-const commitEnd=appSource.indexOf("\\nfunction restoreBackup(",commitStart);
+const commitEnd=appSource.indexOf("\nfunction restoreBackup(",commitStart);
 assert.ok(commitStart>=0&&commitEnd>commitStart,"backup restore commit helper must exist");
 const commitBackupRestore=vm.runInNewContext(appSource.slice(commitStart,commitEnd)+"\\ncommitBackupRestore",{});
 const liveState={plv:10,history:[{id:"old"}]};
