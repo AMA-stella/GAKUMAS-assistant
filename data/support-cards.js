@@ -1,6 +1,6 @@
 /* サポートカード名一覧。個別ページで照合した項目のみ記録。 */
 window.GAKUMAS_DATA=window.GAKUMAS_DATA||{};
-window.GAKUMAS_DATA.supportCards=[
+window.GAKUMAS_DATA.supportCards=[[
   {
     "id": "support-001",
     "name": "我々に不可能はないッ！",
@@ -868,13 +868,24 @@ window.GAKUMAS_DATA.supportCards=[
   {
     "id": "support-041",
     "name": "メリクリ、おねーちゃん♪",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "type": "ダンス",
+    "plan": "アノマリー",
+    "rarity": "SSR",
+    "acquisition": "恒常",
+    "source": "学マス徹底攻略",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/merikuri-onechan/",
+    "verifiedAt": "2027-01-01",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/merikuri-onechan/",
+    "skillCard": "いたずらサンタさん",
+    "skillCardEffect": "温存2段階目に変更、熱意増加+50%（3ターン）、スキルカード使用数追加+1（重複不可・レッスン中1回）",
+    "abilities": [
+      "ダンスパラメータボーナス+8.5%（無凸+6.5%）",
+      "スキルカード（SSR）獲得時、ダンス上昇+6（無凸+5）",
+      "スキルカードサポート発生率+100%（無凸+66.1%）",
+      "ダンスSPレッスン終了時、ダンス上昇+17（無凸+13）",
+      "スキルカード強化時、ダンス上昇+4（無凸+3）",
+      "イベントによるパラメータ上昇+100%（無凸+50%）"
+    ]
   },
   {
     "id": "support-042",
@@ -943,13 +954,23 @@ window.GAKUMAS_DATA.supportCards=[
   {
     "id": "support-045",
     "name": "クールダウンが大切よ！",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "type": "ビジュアル",
+    "plan": "センス",
+    "rarity": "SSR",
+    "acquisition": "恒常",
+    "source": "学マス徹底攻略 サポカ検索",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?card=1836",
+    "verifiedAt": "2027-01-01",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?card=1836",
+    "skillCard": "ほぐれるひととき",
+    "abilities": [
+      "初期ビジュアル上昇+65",
+      "相談選択時、ビジュアル上昇+18",
+      "スキルカードサポート発生率+100%",
+      "スキルカード（SSR）獲得時、ビジュアル上昇+6",
+      "授業・営業終了時、ビジュアル上昇+7",
+      "イベントによるパラメータ上昇+100%"
+    ]
   },
   {
     "id": "support-046",
@@ -1147,13 +1168,24 @@ window.GAKUMAS_DATA.supportCards=[
   {
     "id": "support-055",
     "name": "盛り上げてこー！",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "type": "ダンス",
+    "plan": "フリー",
+    "rarity": "SSR",
+    "acquisition": "配布",
+    "source": "学マス徹底攻略",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/moriageteko/",
+    "verifiedAt": "2027-01-01",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/moriageteko/",
+    "pItem": "わいわいタンバリン",
+    "pItemEffect": "ダンスレッスン終了時、ダンスが400以上の場合、体力回復6（プロデュース中3回）",
+    "abilities": [
+      "初期ダンス上昇+65（無凸+52）",
+      "ダンスSPレッスン発生率+21%（無凸+14%）",
+      "スキルカードサポート発生率+100%（無凸+66.1%）",
+      "ダンスSPレッスン終了時、ダンス上昇+13（無凸+9）",
+      "授業・営業終了時、ダンス上昇+5（無凸+4）",
+      "イベントによるパラメータ上昇+100%（無凸+50%）"
+    ]
   },
   {
     "id": "support-056",
@@ -1178,13 +1210,24 @@ window.GAKUMAS_DATA.supportCards=[
   {
     "id": "support-057",
     "name": "お母さんか！",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "type": "ダンス",
+    "plan": "フリー",
+    "rarity": "SSR",
+    "acquisition": "配布",
+    "source": "学マス徹底攻略",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/okaasanka/",
+    "verifiedAt": "2027-01-01",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/okaasanka/",
+    "pItem": "好き嫌い禁止！",
+    "pItemEffect": "ダンスレッスン・ダンスターンのみ、ターン開始時に体力が50%以下の場合、固定元気+10（レッスン内1回）",
+    "abilities": [
+      "ダンスパラメータボーナス+8.5%（無凸+6.5%）",
+      "ダンスSPレッスン終了時、体力回復5（無凸+4）",
+      "スキルカードサポート発生率+100%（無凸+66.1%）",
+      "ダンスSPレッスン終了時、ダンス上昇+13（無凸+9）",
+      "相談選択時、ダンス上昇+14（無凸+9）",
+      "イベントによるパラメータ上昇+100%（無凸+50%）"
+    ]
   },
   {
     "id": "support-058",
