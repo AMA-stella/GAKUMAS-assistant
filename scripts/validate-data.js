@@ -113,6 +113,23 @@ assert.ok(csvText.includes('"スキル,""特別""\n二行"'),"quotes and embedde
 assert.ok(csvText.includes('"メモ,改行\nあり"'),"commas and newlines must stay inside quoted cells");
 assert.ok(csvText.includes('"\'=cmd"'),"formula-leading note must be neutralized");
 
+const parserStart=appSource.indexOf("function parseInventoryCsv(");
+const parserEnd=appSource.indexOf("\nconst showCsvPreview=",parserStart);
+assert.ok(parserStart>=0&&parserEnd>parserStart,"CSV parser helper must exist");
+const parseInventoryCsv=vm.runInNewContext(appSource.slice(parserStart,parserEnd)+"\nparseInventoryCsv",{});
+const parsedCsv=parseInventoryCsv('\uFEFF分類,名前,メモ\r\n"スキルカード","カード,特別","引用 ""OK"" 改行\r\n2行目"\r\n\r\nPドリンク,お茶,');
+assert.deepEqual(JSON.parse(JSON.stringify(parsedCsv)),[
+  ["分類","名前","メモ"],
+  ["スキルカード","カード,特別",'引用 "OK" 改行\r\n2行目'],
+  ["Pドリンク","お茶",""]
+],"CSV parser must handle BOM, CRLF, quoted commas, escaped quotes, multiline cells and blank rows");
+assert.deepEqual(JSON.parse(JSON.stringify(parseInventoryCsv("a,b\n1,2\n"))),[["a","b"],["1","2"]],"trailing newline must not create an extra row");
+assert.deepEqual(JSON.parse(JSON.stringify(parseInventoryCsv('a,"b""c"\n'))),[["a",'b"c']],"escaped quote at end of row must parse");
+for(const malformed of ['a,"unterminated','a,"b"x','a"b,c','a,b\rc']) {
+  assert.throws(()=>parseInventoryCsv(malformed),/CSVの引用符|CSVの改行形式/,"malformed CSV must be rejected: "+JSON.stringify(malformed));
+}
+
+
 new Function(appSource);
 const helperStart = appSource.indexOf("function buildInventoryImportDraft(");
 const helperEnd = appSource.indexOf("\nconst importInventoryCsv=", helperStart);
