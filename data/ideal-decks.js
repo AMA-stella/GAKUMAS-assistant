@@ -584,6 +584,56 @@ window.GAKUMAS_DATA.idealDecks={
       "confidence": "source-listed",
       "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=2142.1972.1854.1928.1886.1993&idol=3050",
       "note": "攻略ページ掲載の理想編成。"
+    },
+    {
+      "id": "ideal-hiro-garakutarodo-hif",
+      "idolId": "hiro-34",
+      "idolName": "〖ガラクタロード〗篠澤広",
+      "scenario": "H.I.F",
+      "cards": [
+        "support-015",
+        "support-059",
+        "support-013",
+        "support-054",
+        "support-052",
+        "support-202"
+      ],
+      "cardNames": [
+        "大切な思い出、またひとつ",
+        "いつも頑張ってるね。",
+        "もうすぐ本番ですね",
+        "いつまでも続けばいいのに",
+        "おい、来てやったぞ！",
+        "ふわふわでワクワク"
+      ],
+      "confidence": "source-listed",
+      "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=2136.1975.2142.1993.2002.215&idol=2929",
+      "sourceNote": "篠澤広の評価ページ内「おすすめサポカ編成（HIF）」を参照。"
+    },
+    {
+      "id": "ideal-rinami-garakutarodo-hif",
+      "idolId": "rinami-35",
+      "idolName": "〖ガラクタロード〗姫崎莉波",
+      "scenario": "H.I.F",
+      "cards": [
+        "support-013",
+        "support-059",
+        "support-038",
+        "support-052",
+        "support-054",
+        "support-202"
+      ],
+      "cardNames": [
+        "もうすぐ本番ですね",
+        "いつも頑張ってるね。",
+        "自分と向き合う時間だ",
+        "おい、来てやったぞ！",
+        "いつまでも続けばいいのに",
+        "ふわふわでワクワク"
+      ],
+      "confidence": "source-listed",
+      "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=2142.1975.2052.2002.1993.215&idol=2918",
+      "sourceNote": "姫崎莉波の評価ページ内「おすすめサポカ編成（HIF）」を参照。"
     }
   ]
 };

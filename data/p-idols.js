@@ -652,30 +652,46 @@ window.GAKUMAS_DATA.idols=[
     "name": "篠澤広",
     "kana": "",
     "pIdol": "ガラクタロード",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "effect": "未確認",
+    "plan": "センス",
+    "rarity": "SSR",
+    "effect": "集中",
     "color": "#b7c9e8",
     "dark": "#46556e",
     "initial": "篠",
     "source": "学マス徹底攻略 Pアイドル一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "acquisition": "フェス限定",
+    "skillCards": [
+      "わたしだけの思い出",
+      "あなたがくれた夢"
+    ],
+    "skillCard": "わたしだけの思い出／あなたがくれた夢",
+    "pItem": "すべてを賭けた輝き",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/garakutarodo-shinosawahiro/"
   },
   {
     "id": "rinami-35",
     "name": "姫崎莉波",
     "kana": "",
     "pIdol": "ガラクタロード",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "effect": "未確認",
+    "plan": "センス",
+    "rarity": "SSR",
+    "effect": "好調",
     "color": "#f0a7b7",
     "dark": "#714252",
     "initial": "姫",
     "source": "学マス徹底攻略 Pアイドル一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "acquisition": "フェス限定",
+    "skillCards": [
+      "お姉さんの感覚",
+      "自然体の魅力"
+    ],
+    "skillCard": "お姉さんの感覚／自然体の魅力",
+    "pItem": "憧れ続けた輝き",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/garakutarodo-himesakirinami/"
   },
   {
     "id": "temari-36",
