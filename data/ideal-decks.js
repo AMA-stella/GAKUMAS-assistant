@@ -634,6 +634,31 @@ window.GAKUMAS_DATA.idealDecks={
       "confidence": "source-listed",
       "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=2142.1975.2052.2002.1993.215&idol=2918",
       "sourceNote": "姫崎莉波の評価ページ内「おすすめサポカ編成（HIF）」を参照。"
+    },
+    {
+      "id": "ideal-misuzu-neeitchauyo-hif",
+      "idolId": "misuzu-23",
+      "idolName": "〖「ねえ、言っちゃうよ。」〗秦谷美鈴",
+      "scenario": "H.I.F",
+      "cards": [
+        "support-059",
+        "support-013",
+        "support-054",
+        "support-052",
+        "support-095",
+        "support-202"
+      ],
+      "cardNames": [
+        "いつも頑張ってるね。",
+        "もうすぐ本番ですね",
+        "いつまでも続けばいいのに",
+        "おい、来てやったぞ！",
+        "あっちも行きたいですわ！",
+        "ふわふわでワクワク"
+      ],
+      "confidence": "source-listed",
+      "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=1975.2142.1993.2002.1857.215&idol=3019",
+      "note": "攻略ページ掲載の理想編成。"
     }
   ]
 };
