@@ -1756,13 +1756,24 @@ window.GAKUMAS_DATA.supportCards=[
   {
     "id": "support-084",
     "name": "プロデュースって大変ね",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "type": "ダンス",
+    "plan": "アノマリー",
+    "rarity": "SSR",
+    "acquisition": "配布",
+    "source": "学マス徹底攻略",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/purodyusuttetaihenne/",
+    "verifiedAt": "2027-01-01",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/purodyusuttetaihenne/",
+    "pItem": "アイドルパワー測定機",
+    "pItemEffect": "ダンスレッスン・ダンスターンのみ、ターン開始時に温存の場合、体力回復5（レッスン内1回）",
+    "abilities": [
+      "初期ダンス上昇+65（無凸+52）",
+      "ダンスSPレッスン発生率+21%（無凸+14%）",
+      "スキルカードサポート発生率+100%（無凸+66.1%）",
+      "活動支給・差し入れ選択時、体力回復4（無凸+3）",
+      "試験・オーディション終了時、ダンス上昇+17（無凸+11・プロデュース中2回）",
+      "イベントによるパラメータ上昇+100%（無凸+50%）"
+    ]
   },
   {
     "id": "support-085",
@@ -1899,46 +1910,88 @@ window.GAKUMAS_DATA.supportCards=[
   {
     "id": "support-091",
     "name": "二人ならあっという間だね",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "type": "ボーカル",
+    "plan": "フリー",
+    "rarity": "SSR",
+    "acquisition": "恒常",
+    "source": "学マス徹底攻略",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/futarinaraattoiumadane/",
+    "verifiedAt": "2027-01-01",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/futarinaraattoiumadane/",
+    "pItem": "とろけた時間",
+    "pItemEffect": "ボーカルレッスン・ボーカルターンのみ、ターン開始時にパラメータ上昇量増加50%（1ターン）（レッスン内3回）",
+    "abilities": [
+      "ボーカルパラメータボーナス+8.5%（無凸+6.5%）",
+      "授業・営業終了時、ボーカル上昇+7（無凸+5）",
+      "スキルカードサポート発生率+100%（無凸+66.1%）",
+      "スキルカード強化時、ボーカル上昇+4（無凸+3）",
+      "ボーカルSPレッスン終了時、ボーカル上昇+17（無凸+13）",
+      "イベントによるパラメータ上昇+100%（無凸+50%）"
+    ]
   },
   {
     "id": "support-092",
     "name": "1人たりとも欠ける事なく",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "type": "ボーカル",
+    "plan": "フリー",
+    "rarity": "SSR",
+    "acquisition": "配布",
+    "source": "学マス徹底攻略",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/1ritaritomokakerukotonaku/",
+    "verifiedAt": "2027-01-01",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/1ritaritomokakerukotonaku/",
+    "pItem": "みんなの教科書",
+    "pItemEffect": "ボーカルレッスン・ボーカルターンのみ、ターン開始時に体力が50%以下の場合、体力回復4（レッスン内1回）",
+    "abilities": [
+      "初期ボーカル上昇+65",
+      "ボーカルSPレッスン発生率+21%",
+      "スキルカードサポート発生率+100%",
+      "ボーカルSPレッスン終了時、体力回復5",
+      "相談選択時、ボーカル上昇+14",
+      "イベントによるパラメータ上昇+100%"
+    ]
   },
   {
     "id": "support-093",
     "name": "新たな挑戦の成功ですわ！",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
+    "type": "ビジュアル",
+    "plan": "フリー",
+    "rarity": "SSR",
     "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "source": "学マス徹底攻略",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?card=1836",
+    "verifiedAt": "2027-01-01",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?card=1836",
+    "abilities": [
+      "初期ビジュアル上昇+65",
+      "ビジュアルSPレッスン発生率+28%",
+      "ビジュアルレッスン終了時、ビジュアル上昇+6",
+      "スキルカードサポート発生率+100%",
+      "アクティブスキルカード獲得時、ビジュアル上昇+3",
+      "イベントによるパラメータ上昇+100%"
+    ]
   },
   {
     "id": "support-094",
     "name": "ゆっくりと過ごしましょう",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "type": "ビジュアル",
+    "plan": "ロジック",
+    "rarity": "SSR",
+    "acquisition": "恒常",
+    "source": "学マス徹底攻略",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/yukkuritosugoshimashou/",
+    "verifiedAt": "2027-01-01",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/yukkuritosugoshimashou/",
+    "skillCard": "その本、おもしろい？",
+    "skillCardEffect": "強化後：体力消費-4、好印象が3以上の場合に好印象の150%分パラメータ上昇、やる気が3以上の場合に元気の70%分パラメータ上昇、スキルカード使用数追加+1（重複不可・レッスン中1回）",
+    "abilities": [
+      "初期ビジュアル上昇+65（無凸+52）",
+      "ビジュアルSPレッスン終了時、体力回復7（無凸+5）",
+      "スキルカードサポート発生率+100%（無凸+66.1%）",
+      "ビジュアルSPレッスン終了時、ビジュアル上昇+17（無凸+13）",
+      "相談でPドリンク交換後、ビジュアル上昇+11（無凸+8）",
+      "イベントによるパラメータ上昇+100%（無凸+50%）"
+    ]
   },
   {
     "id": "support-095",
@@ -1965,13 +2018,24 @@ window.GAKUMAS_DATA.supportCards=[
   {
     "id": "support-096",
     "name": "夏を満喫するわよ！",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "type": "ダンス",
+    "plan": "ロジック",
+    "rarity": "SSR",
+    "acquisition": "シーズン限定",
+    "source": "学マス徹底攻略",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/natsuomankitsusuruwayo/",
+    "verifiedAt": "2027-01-01",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/natsuomankitsusuruwayo/",
+    "pItem": "873シューター",
+    "pItemEffect": "ダンスレッスン・ダンスターンのみ、ターン開始時に好印象+2、体力回復1（レッスン内2回）",
+    "abilities": [
+      "ダンスパラメータボーナス+8.5%（無凸+6.5%）",
+      "メンタルスキルカード強化時、ダンス上昇+9（無凸+7）",
+      "スキルカードサポート発生率+100%（無凸+66.1%）",
+      "ダンスSPレッスン終了時、ダンス上昇+17（無凸+13）",
+      "授業・営業終了時、ダンス上昇+7（無凸+5）",
+      "イベントによるパラメータ上昇+100%（無凸+50%）"
+    ]
   },
   {
     "id": "support-097",
