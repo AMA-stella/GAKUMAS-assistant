@@ -1,16 +1,18 @@
-/* サポートカード名一覧。攻略DB掲載220枚。タイプ・性能等は個別照合前のため未確認。 */
+/* サポートカード名一覧。個別ページで照合した項目のみ記録。 */
 window.GAKUMAS_DATA=window.GAKUMAS_DATA||{};
 window.GAKUMAS_DATA.supportCards=[
   {
     "id": "support-001",
     "name": "我々に不可能はないッ！",
-    "type": "未確認",
+    "type": "ボーカル",
     "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
+    "rarity": "SSR",
+    "acquisition": "配布",
     "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/warewarenifukanouhanai/",
+    "verifiedAt": "2026-12-26",
+    "effect": "やる気効果のスキルカード獲得時、Vo700以上でVo+20・体力回復5（2回）",
+    "pItem": "極秘ミッションメモ"
   },
   {
     "id": "support-002",
