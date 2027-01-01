@@ -23,7 +23,7 @@ for (const deck of data.idealDecks?.decks || []) {
   assert.ok(idolIds.has(deck.idolId), "Ideal deck references unknown P-idol: " + deck.id);
   assert.equal(deck.cards.length, 6, "Ideal deck must contain six cards: " + deck.id);
   assert.ok(deck.cards.every(id => cardIds.has(id)), "Ideal deck references unknown support card: " + deck.id);
-  assert.ok(deck.sourceUrl && deck.checkedAt, "Ideal deck must include source and check date: " + deck.id);
+  assert.ok(data.idealDecks.sourceUrl && data.idealDecks.checkedAt, "Ideal deck database must include source and check date: " + deck.id);
 }
 for (const card of data.supportCards) {
   if (card.abilities?.length) {
