@@ -734,6 +734,56 @@ window.GAKUMAS_DATA.idealDecks={
       "confidence": "source-listed",
       "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=1984.2142.1960.2049.1993.2042&idol=2954",
       "note": "攻略ページ掲載の理想編成。"
+    },
+    {
+      "id": "ideal-rinami-sugar-flavor-hif",
+      "idolId": "rinami-31",
+      "idolName": "〖SUGAR FLAVOR〗姫崎莉波",
+      "scenario": "H.I.F",
+      "cards": [
+        "support-056",
+        "support-013",
+        "support-064",
+        "support-039",
+        "support-054",
+        "support-041"
+      ],
+      "cardNames": [
+        "放っておけない気になる子",
+        "もうすぐ本番ですね",
+        "よくやったな、倉本。",
+        "なぜこんなところにッ！？",
+        "いつまでも続けばいいのに",
+        "メリクリ、おねーちゃん♪"
+      ],
+      "confidence": "source-listed",
+      "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=1984.2142.1960.2049.1993.2042&idol=2954",
+      "sourceNote": "姫崎莉波の評価ページ内「おすすめサポカ編成（HIF）」を参照。"
+    },
+    {
+      "id": "ideal-mao-sugar-flavor-hif",
+      "idolId": "mao-32",
+      "idolName": "〖SUGAR FLAVOR〗有村麻央",
+      "scenario": "H.I.F",
+      "cards": [
+        "support-054",
+        "support-013",
+        "support-045",
+        "support-115",
+        "support-098",
+        "support-079"
+      ],
+      "cardNames": [
+        "いつまでも続けばいいのに",
+        "もうすぐ本番ですね",
+        "クールダウンが大切よ！",
+        "可愛いと可愛いで可愛い！",
+        "夏を楽しみましょう！",
+        "もう一度、最初から！"
+      ],
+      "confidence": "source-listed",
+      "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=1993.2142.2027.1099.1847.1911&idol=2947",
+      "sourceNote": "有村麻央の評価ページ内「おすすめサポカ編成（HIF）」を参照。"
     }
   ]
 };
