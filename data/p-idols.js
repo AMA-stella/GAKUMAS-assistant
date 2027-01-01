@@ -583,15 +583,22 @@ window.GAKUMAS_DATA.idols=[
     "name": "花海佑芽",
     "kana": "",
     "pIdol": "GO MY WAY!!",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "effect": "未確認",
+    "plan": "ロジック",
+    "rarity": "SSR",
+    "effect": "好印象",
     "color": "#f2a17f",
     "dark": "#714b3d",
     "initial": "花",
     "source": "学マス徹底攻略 Pアイドル一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "acquisition": "ライブツアー限定",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/go-my-way-hanamiume/",
+    "skillCards": [
+      "これぞアイドル！"
+    ],
+    "skillCard": "これぞアイドル！",
+    "pItem": "アイドル博士の必需品"
   },
   {
     "id": "saki-29",

@@ -759,6 +759,31 @@ window.GAKUMAS_DATA.idealDecks={
       "confidence": "source-listed",
       "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=1993.2142.2027.1099.1847.1911&idol=2947",
       "sourceNote": "有村麻央の評価ページ内「おすすめサポカ編成（HIF）」を参照。"
+    },
+    {
+      "id": "ideal-ume-gomyway-hif",
+      "idolId": "ume-28",
+      "idolName": "〖GO MY WAY!!〗花海佑芽",
+      "scenario": "H.I.F",
+      "cards": [
+        "support-051",
+        "support-019",
+        "support-026",
+        "support-042",
+        "support-086",
+        "support-054"
+      ],
+      "cardNames": [
+        "おっと、危ないよ",
+        "次の曲は～ッあの曲だ！！",
+        "上かッ！！",
+        "やっと見つけたぞ！",
+        "そろそろ焼けたかな？",
+        "いつまでも続けばいいのに"
+      ],
+      "confidence": "source-listed",
+      "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=2005.2122.2094.2039.1886.1993&idol=2975",
+      "note": "攻略ページ掲載の理想編成。"
     }
   ]
 };
