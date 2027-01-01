@@ -182,6 +182,19 @@ assert.equal(roundTripDraft.skillInventory[0].note,'メモ,"詳細"\n二行目',
 assert.equal(roundTripDraft.skillInventory[0].count,7);
 assert.equal(roundTripDraft.drinkInventory[0].name,"元気ドリンク");
 assert.equal(roundTripDraft.drinkInventory[0].count,4);
+
+const historyHelperStart=appSource.indexOf("function buildHistoryCsvRows(");
+const historyHelperEnd=appSource.indexOf("\\nfunction history()",historyHelperStart);
+assert.ok(historyHelperStart>=0&&historyHelperEnd>historyHelperStart,"history CSV row builder must exist");
+const buildHistoryCsvRows=vm.runInNewContext(appSource.slice(historyHelperStart,historyHelperEnd)+"\\nbuildHistoryCsvRows",{});
+const historyRows=buildHistoryCsvRows([{id:"h-1",date:"2027-01-02",idol:"=HYPERLINK(1)",pIdol:"カード,特別",scenario:"N.I.A",vo:1200,da:1300,vi:1400,score:25000,rank:"SSS",favorite:true,memo:'メモ,"引用"\\n2行目'},{id:"h-2",idol:"花海咲季",favorite:false}]);
+assert.equal(historyRows.length,3,"history export must include every visible record");
+assert.deepEqual(JSON.parse(JSON.stringify(historyRows[0])),["記録ID","日付","アイドル名","Pアイドル名・衣装","シナリオ","Vo","Da","Vi","最終スコア","評価ランク","お気に入り","メモ"]);
+assert.equal(historyRows[1][2],"=HYPERLINK(1)","history values are passed intact to shared safe CSV serializer");
+assert.equal(historyRows[1][10],"はい");
+assert.equal(historyRows[1][11],'メモ,"引用"\\n2行目');
+assert.equal(historyRows[2][2],"花海咲季");
+
 const html = fs.readFileSync("index.html", "utf8");
 const appIndex = html.indexOf('src="./app.js"');
 assert.ok(appIndex > -1, "app.js must be loaded");
