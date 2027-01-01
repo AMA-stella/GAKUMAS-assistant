@@ -175,15 +175,22 @@ window.GAKUMAS_DATA.idols=[
     "name": "氷渡香名江",
     "kana": "",
     "pIdol": "メタモルフォーゼ",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "effect": "未確認",
+    "plan": "センス",
+    "rarity": "SSR",
+    "effect": "集中",
     "color": "#d8b7a0",
     "dark": "#705044",
     "initial": "氷",
     "source": "学マス徹底攻略 Pアイドル一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "acquisition": "恒常",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/metamorufoze-hiwatarikanae/",
+    "skillCards": [
+      "柔らかな光の中で"
+    ],
+    "skillCard": "柔らかな光の中で",
+    "pItem": "なにかが変わる予感"
   },
   {
     "id": "misuzu-11",

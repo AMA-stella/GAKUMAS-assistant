@@ -230,6 +230,31 @@ window.GAKUMAS_DATA.idealDecks={
       "confidence": "source-listed",
       "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=2142.1975.2002.2052.1993.215&idol=5553",
       "note": "攻略ページ掲載の理想編成。カード性能・ゲーム内効果の完全な再計算は行わない。"
+    },
+    {
+      "id": "ideal-kanae-metamorufose-hatsu",
+      "idolId": "kanae-10",
+      "idolName": "〖メタモルフォーゼ〗氷渡香名江",
+      "scenario": "初",
+      "cards": [
+        "support-045",
+        "support-059",
+        "support-011",
+        "support-013",
+        "support-006",
+        "support-007"
+      ],
+      "cardNames": [
+        "クールダウンが大切よ！",
+        "いつも頑張ってるね。",
+        "小悪魔になっちゃえ♪",
+        "もうすぐ本番ですね",
+        "お嬢様、失礼いたします",
+        "こんな写真もありますわ"
+      ],
+      "confidence": "source-listed",
+      "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=2027.1975.2145.2142.5480.5156&idol=5469",
+      "note": "攻略ページ掲載の理想編成。育成シナリオは「初」。"
     }
   ]
 };
