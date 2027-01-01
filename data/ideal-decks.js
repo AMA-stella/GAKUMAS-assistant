@@ -80,6 +80,31 @@ window.GAKUMAS_DATA.idealDecks={
       "confidence": "source-listed",
       "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=1984.2142.1960.2049.1993.215&idol=2982",
       "note": "攻略サイトのサポカ編成シミュレーターに表示された理想編成。シナリオはページ上で特定できないため未確認。"
+    },
+    {
+      "id": "ideal-kotone-garakutarodo-hif",
+      "idolId": "kotone-4",
+      "idolName": "〖ガラクタロード〗藤田ことね",
+      "scenario": "H.I.F",
+      "cards": [
+        "support-013",
+        "support-060",
+        "support-086",
+        "support-002",
+        "support-042",
+        "support-054"
+      ],
+      "cardNames": [
+        "もうすぐ本番ですね",
+        "推し活なひととき、だね！",
+        "そろそろ焼けたかな？",
+        "いたずらチャンス♪",
+        "やっと見つけたぞ！",
+        "いつまでも続けばいいのに"
+      ],
+      "confidence": "source-listed",
+      "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=2142.1972.1886.6301.2039.1993&idol=6197",
+      "note": "攻略ページ掲載の理想編成。カード性能・ゲーム内効果の完全な再計算は行わない。"
     }
   ]
 };
