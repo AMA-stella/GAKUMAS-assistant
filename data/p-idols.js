@@ -116,15 +116,22 @@ window.GAKUMAS_DATA.idols=[
     "name": "月村手毬",
     "kana": "",
     "pIdol": "標",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "effect": "未確認",
+    "plan": "センス",
+    "rarity": "SSR",
+    "effect": "集中",
     "color": "#a7c9f4",
     "dark": "#354e77",
     "initial": "月",
     "source": "学マス徹底攻略 Pアイドル一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "acquisition": "恒常",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/shirube-tsukimuratemari/",
+    "skillCards": [
+      "スーパースターの光"
+    ],
+    "skillCard": "スーパースターの光",
+    "pItem": "飛翔の標"
   },
   {
     "id": "mao-8",

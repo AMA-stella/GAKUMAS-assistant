@@ -155,6 +155,31 @@ window.GAKUMAS_DATA.idealDecks={
       "confidence": "source-listed",
       "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=2142.1975.2052.2002.1993.215&idol=5963",
       "note": "攻略ページ掲載の理想編成。カード性能・ゲーム内効果の完全な再計算は行わない。"
+    },
+    {
+      "id": "ideal-temari-shirube-hif",
+      "idolId": "temari-7",
+      "idolName": "〖標〗月村手毬",
+      "scenario": "H.I.F",
+      "cards": [
+        "support-013",
+        "support-059",
+        "support-095",
+        "support-052",
+        "support-054",
+        "support-202"
+      ],
+      "cardNames": [
+        "もうすぐ本番ですね",
+        "いつも頑張ってるね。",
+        "あっちも行きたいですわ！",
+        "おい、来てやったぞ！",
+        "いつまでも続けばいいのに",
+        "ふわふわでワクワク"
+      ],
+      "confidence": "source-listed",
+      "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=2142.1975.1857.2002.1993.215&idol=5954",
+      "note": "攻略ページ掲載の理想編成。カード性能・ゲーム内効果の完全な再計算は行わない。"
     }
   ]
 };
