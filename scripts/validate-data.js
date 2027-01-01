@@ -45,6 +45,35 @@ for (const deck of data.idealDecks?.decks || []) {
   }
 }
 const appSource = fs.readFileSync("app.js", "utf8");
+const restoreStart = appSource.indexOf("function inspectBackupPayload(");
+const restoreEnd = appSource.indexOf("\nfunction restoreBackup(", restoreStart);
+assert.ok(restoreStart >= 0 && restoreEnd > restoreStart, "backup inspector must exist");
+const inspectBackupPayload = vm.runInNewContext(appSource.slice(restoreStart, restoreEnd) + "\ninspectBackupPayload", {});
+const validBackup = { format: "gakumas-assistant-backup", version: 1, exportedAt: "2027-01-02T00:00:00.000Z", state: {
+  history: [{ id: "h1", favorite: true }], cards: [{ id: "c1", name: "カード", dupe: 2, level: 50, performanceByProgress: { "2-50": { sp: { Vo: 12, Da: 8, Vi: 4 }, support: 3 } } }],
+  decks: [{}], trainingLog: [{}], skillInventory: [{ name: "スキル", count: 3, category: "センス", note: "memo" }], drinkInventory: [{ name: "ドリンク", count: 2 }]
+}};
+const inspected = inspectBackupPayload(validBackup);
+assert.equal(inspected.counts.performanceEntries, 1);
+assert.equal(inspected.counts.favorites, 1);
+assert.equal(inspected.counts.skillCount, 3);
+assert.equal(inspected.counts.drinkCount, 2);
+assert.equal(inspected.state.cards[0].performanceByProgress["2-50"].sp.Vo, 12);
+for (const mutate of [
+  b => { b.state.cards[0].performanceByProgress["5-50"] = {}; },
+  b => { b.state.cards[0].performanceByProgress["2-101"] = {}; },
+  b => { b.state.cards[0].performanceByProgress["2-50"].sp.Vo = -1; },
+  b => { b.state.cards[0].performanceByProgress["2-50"].support = "NaN"; },
+  b => { b.state.skillInventory[0].count = 1000; },
+  b => { b.state.drinkInventory[0].name = ""; },
+  b => { b.state.cards[0].level = 101; }
+]) {
+  const bad = JSON.parse(JSON.stringify(validBackup)); mutate(bad);
+  assert.throws(() => inspectBackupPayload(bad), /backup validation/, "invalid backup must be rejected");
+}
+const legacyBackup = inspectBackupPayload({ format: "gakumas-assistant-backup", version: 1, state: { history: [], cards: [], decks: [] } });
+assert.equal(legacyBackup.counts.performanceEntries, 0, "legacy backups without optional inventories remain valid");
+
 new Function(appSource);
 const helperStart = appSource.indexOf("function buildInventoryImportDraft(");
 const helperEnd = appSource.indexOf("\nconst importInventoryCsv=", helperStart);
