@@ -954,46 +954,88 @@ window.GAKUMAS_DATA.supportCards=[
   {
     "id": "support-046",
     "name": "月村手毬、興味深いわね",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "type": "ボーカル",
+    "plan": "ロジック",
+    "rarity": "SSR",
+    "acquisition": "ライブツアー限定",
+    "source": "学マス徹底攻略 個別ページ",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/tsukimuratemari-kyoumibukai/",
+    "verifiedAt": "2027-01-01",
+    "skillCard": "対象、ロックオン",
+    "abilities": [
+      "Voパラメータボーナス+8.5%（無凸+6.5%）",
+      "活動支給・差し入れ選択時Vo+17（無凸+12）",
+      "スキルカードサポート発生率+100%（無凸+66.1%）",
+      "Vo SPレッスン終了時Vo+17（無凸+13）",
+      "スキルカード削除時Vo+11（無凸+8）",
+      "イベントによるパラメータ上昇+100%（無凸+50%）"
+    ],
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/tsukimuratemari-kyoumibukai/"
   },
   {
     "id": "support-047",
     "name": "これは――お城ッ！！",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "type": "ボーカル",
+    "plan": "センス",
+    "rarity": "SSR",
+    "acquisition": "ライブツアー限定",
+    "source": "学マス徹底攻略 個別ページ",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/korehaoshiro/",
+    "verifiedAt": "2027-01-01",
+    "pItem": "お礼のティーセット",
+    "pItemEffect": "特別指導開始時、Vo400以上でVo+30・Pポイント+20・体力回復10（1回）",
+    "abilities": [
+      "初期Vo+65（無凸+52）",
+      "活動支給・差し入れ選択時Vo+17（無凸+12）",
+      "スキルカードサポート発生率+100%（無凸+66.1%）",
+      "好調効果のスキルカード獲得時Vo+4（無凸+3）",
+      "スキルカードカスタマイズ時Vo+11（無凸+8・6回）",
+      "イベントによるパラメータ上昇+100%（無凸+50%）"
+    ],
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/korehaoshiro/"
   },
   {
     "id": "support-048",
     "name": "大運動会、開催っ！",
-    "type": "未確認",
+    "type": "ボーカル",
     "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "rarity": "SSR",
+    "acquisition": "配布",
+    "source": "学マス徹底攻略 個別ページ",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/daiundoukai-kaisai/",
+    "verifiedAt": "2027-01-01",
+    "skillCard": "勝利をつかめ！",
+    "abilities": [
+      "初期Vo+65",
+      "SPレッスン終了時、体力回復4",
+      "スキルカードサポート発生率+100%",
+      "授業・営業終了時Vo+7",
+      "SPレッスン終了時、所持スキルカード20枚以上でVo+21（4回）",
+      "イベントによるパラメータ上昇+100%"
+    ],
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/daiundoukai-kaisai/"
   },
   {
     "id": "support-049",
     "name": "ちょっと詳しいんです！",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "type": "ビジュアル",
+    "plan": "ロジック",
+    "rarity": "SSR",
+    "acquisition": "恒常",
+    "source": "学マス徹底攻略 個別ページ",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/chottokuwashiindesu/",
+    "verifiedAt": "2027-01-01",
+    "pItem": "月刊アニメトーク♪",
+    "pItemEffect": "ビジュアルレッスン中、好印象+3・山札か捨札のSSRスキルカードを手札に移動（1回）",
+    "abilities": [
+      "初期Vi+65（無凸+52）",
+      "Vi SPレッスン発生率+28%（無凸+21%）",
+      "スキルカードサポート発生率+100%（無凸+66.1%）",
+      "SPレッスン終了時、所持スキルカード20枚以上でVi+21（無凸+15・4回）",
+      "スキルカードカスタマイズ時Vi+11（無凸+8・6回）",
+      "イベントによるパラメータ上昇+100%（無凸+50%）"
+    ],
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/chottokuwashiindesu/"
   },
   {
     "id": "support-050",
@@ -1002,7 +1044,7 @@ window.GAKUMAS_DATA.supportCards=[
     "plan": "アノマリー",
     "rarity": "SSR",
     "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポカ能力検索",
+    "source": "学マス徹底攻略 能力検索",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?card=372",
     "verifiedAt": "2027-01-01",
     "abilities": [
@@ -1018,13 +1060,24 @@ window.GAKUMAS_DATA.supportCards=[
   {
     "id": "support-051",
     "name": "おっと、危ないよ",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "type": "ボーカル",
+    "plan": "ロジック",
+    "rarity": "SSR",
+    "acquisition": "ライブツアー限定",
+    "source": "学マス徹底攻略 個別ページ",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/otto-abunaiyo/",
+    "verifiedAt": "2027-01-01",
+    "pItem": "体力作りの教材？",
+    "pItemEffect": "やる気効果のスキルカード獲得時、Vo400以上でVo+30・体力回復5（2回）",
+    "abilities": [
+      "Voパラメータボーナス+8.5%（無凸+6.5%）",
+      "授業・営業終了時Vo+7（無凸+5）",
+      "スキルカードサポート発生率+100%（無凸+66.1%）",
+      "Vo SPレッスン終了時Vo+17（無凸+13）",
+      "活動支給・差し入れ選択時Vo+17（無凸+12）",
+      "イベントによるパラメータ上昇+100%（無凸+50%）"
+    ],
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/otto-abunaiyo/"
   },
   {
     "id": "support-052",
@@ -1033,31 +1086,41 @@ window.GAKUMAS_DATA.supportCards=[
     "plan": "センス",
     "rarity": "SSR",
     "acquisition": "恒常",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
+    "source": "学マス徹底攻略 能力検索",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?card=1886",
     "verifiedAt": "2027-01-01",
     "pItem": "ピークタイムフラッグ",
     "pItemEffect": "集中効果のスキルカード獲得時、Da700以上でDa+20・体力回復5（3回）",
     "abilities": [
-      "初期Da+65（無凸+52）",
-      "Da SPレッスン発生率+28%（無凸+21%）",
-      "スキルカードサポート発生率+100%（無凸+66.1%）",
-      "Da SPレッスン終了時Da+17（無凸+13）",
-      "Pドリンク獲得時Da+5（無凸+4）",
-      "イベントによるパラメータ上昇+100%（無凸+50%）"
+      "初期Da+65",
+      "Da SPレッスン発生率+28%",
+      "Da SPレッスン終了時Da+17",
+      "スキルカードサポート発生率+100%",
+      "Pドリンク獲得時Da+5",
+      "イベントによるパラメータ上昇+100%"
     ],
-    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/oi-kiteyattazo/"
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?card=1886"
   },
   {
     "id": "support-053",
     "name": "仲直りしましょう",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "type": "ボーカル",
+    "plan": "フリー",
+    "rarity": "SSR",
+    "acquisition": "配布",
+    "source": "学マス徹底攻略 個別ページ",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/nakanaorishimashou/",
+    "verifiedAt": "2027-01-01",
+    "skillCard": "月明かりに包まれて",
+    "abilities": [
+      "初期Vo+65（無凸+52）",
+      "初期Pポイント+30（無凸+20）",
+      "スキルカードサポート発生率+100%（無凸+66.1%）",
+      "授業・営業終了時Vo+5（無凸+4）",
+      "スキルカード削除時Vo+8（無凸+6）",
+      "イベントによるパラメータ上昇+100%（無凸+50%）"
+    ],
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/nakanaorishimashou/"
   },
   {
     "id": "support-054",
