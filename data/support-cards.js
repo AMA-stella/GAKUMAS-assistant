@@ -2040,35 +2040,66 @@ window.GAKUMAS_DATA.supportCards=[
   {
     "id": "support-097",
     "name": "花火、やりませんか？",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "type": "ビジュアル",
+    "plan": "センス",
+    "rarity": "SSR",
+    "acquisition": "シーズン限定",
+    "source": "学マス徹底攻略",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/hanabi-yarimasenka/",
+    "verifiedAt": "2027-01-01",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/hanabi-yarimasenka/",
+    "skillCard": "交わる感情",
+    "skillCardEffect": "強化後：消費-4、パラメータ+13（集中効果を1.5倍適用）、集中+5（レッスン中1回）",
+    "abilities": [
+      "ビジュアルパラメータボーナス+8.5%",
+      "アクティブスキルカード獲得時、ビジュアル上昇+3",
+      "スキルカードサポート発生率+100%",
+      "ビジュアルSPレッスン終了時、ビジュアル上昇+17",
+      "相談選択時、ビジュアル上昇+18",
+      "イベントによるパラメータ上昇+100%"
+    ]
   },
   {
     "id": "support-098",
     "name": "夏を楽しみましょう！",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
+    "type": "ボーカル",
+    "plan": "センス",
+    "rarity": "SSR",
     "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "source": "学マス徹底攻略",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?card=599",
+    "verifiedAt": "2027-01-01",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?card=599",
+    "abilities": [
+      "ボーカルパラメータボーナス+8.5%",
+      "初期Pポイント+40",
+      "スキルカードサポート発生率+100%",
+      "ボーカルSPレッスン終了時、ボーカル上昇+17",
+      "相談でPドリンク交換後、ボーカル上昇+11",
+      "イベントによるパラメータ上昇+100%"
+    ]
   },
   {
     "id": "support-099",
     "name": "一時休戦です",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "type": "ボーカル",
+    "plan": "センス",
+    "rarity": "SSR",
+    "acquisition": "シーズン限定",
+    "source": "学マス徹底攻略",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/ichijikyuusendesu/",
+    "verifiedAt": "2027-01-01",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/ichijikyuusendesu/",
+    "skillCard": "はじける水しぶき",
+    "skillCardEffect": "強化後：消費-6、パラメータ+45、好調が4ターン以上の場合、2ターン後に体力回復4（レッスン中1回）",
+    "abilities": [
+      "ボーカルパラメータボーナス+8.5%",
+      "初期Pポイント+40",
+      "スキルカードサポート発生率+100%",
+      "ボーカルSPレッスン終了時、ボーカル上昇+17",
+      "活動支給・差し入れ選択時、ボーカル上昇+17",
+      "イベントによるパラメータ上昇+100%"
+    ]
   },
   {
     "id": "support-100",
@@ -2084,13 +2115,24 @@ window.GAKUMAS_DATA.supportCards=[
   {
     "id": "support-101",
     "name": "「ア」じゃなくて「エ」！",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "type": "ビジュアル",
+    "plan": "ロジック",
+    "rarity": "SSR",
+    "acquisition": "恒常",
+    "source": "学マス徹底攻略",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/a-janakute-e/",
+    "verifiedAt": "2027-01-01",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/a-janakute-e/",
+    "skillCard": "お泊り猛勉強",
+    "skillCardEffect": "強化後：体力消費-1、パラメータ+3、好印象+6、次のターンにスキルカードを引く（レッスン中1回）",
+    "abilities": [
+      "初期ビジュアル上昇+65（無凸+52）",
+      "ビジュアルSPレッスン発生率+28%（無凸+21%）",
+      "スキルカードサポート発生率+100%（無凸+66.1%）",
+      "ビジュアルレッスン終了時、ビジュアル上昇+6（無凸+4）",
+      "メンタルスキルカード獲得時、ビジュアル上昇+3（無凸+2）",
+      "イベントによるパラメータ上昇+100%（無凸+50%）"
+    ]
   },
   {
     "id": "support-102",
