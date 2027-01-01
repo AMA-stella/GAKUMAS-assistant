@@ -54,3 +54,6 @@
 
 /* History edit actions */
 .detail-card .form-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.detail-card .form-actions .action-button{flex:1;min-width:110px}
+
+/* Compare the live tracker with the most recently saved checkpoint */
+.training-compare{display:grid;gap:9px;padding:12px;border:1px solid #e8a9d144;border-radius:12px;background:linear-gradient(135deg,#e8a9d112,#9b8be80b)}.training-compare>strong{font-size:12px;color:#f3d9ed}.training-compare>small{font-size:9px;color:var(--muted);line-height:1.5}.training-compare-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}.training-compare-grid>span{display:grid;gap:4px;padding:8px 4px;text-align:center;border:1px solid #ffffff15;border-radius:9px;background:#ffffff08}.training-compare-grid b{font-size:9px;color:var(--muted)}.training-compare-grid strong{font-size:15px;color:#e6dff5}.training-compare-grid strong.is-up{color:#8fe0b6}.training-compare-grid strong.is-down{color:#f0a0a9}@media(max-width:360px){.training-compare-grid{gap:4px}.training-compare-grid strong{font-size:13px}}
