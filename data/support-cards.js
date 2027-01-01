@@ -2357,13 +2357,22 @@ window.GAKUMAS_DATA.supportCards=[
   {
     "id": "support-112",
     "name": "まるで王子様みたいな",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
+    "type": "ビジュアル",
+    "plan": "フリー",
+    "rarity": "SSR",
     "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "source": "学マス徹底攻略",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?card=2073",
+    "verifiedAt": "2027-01-01",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?card=2073",
+    "abilities": [
+      "初期ビジュアル上昇+65",
+      "メンタルスキルカード獲得時、ビジュアル上昇+3",
+      "ビジュアルSPレッスン発生率+28%",
+      "スキルカードサポート発生率+100%",
+      "ビジュアルSPレッスン終了時、ビジュアル上昇+17",
+      "イベントによるパラメータ上昇+100%"
+    ]
   },
   {
     "id": "support-113",
@@ -2489,24 +2498,46 @@ window.GAKUMAS_DATA.supportCards=[
   {
     "id": "support-119",
     "name": "まじか。",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "type": "ダンス",
+    "plan": "フリー",
+    "rarity": "SSR",
+    "acquisition": "恒常",
+    "source": "学マス徹底攻略",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/majika/",
+    "verifiedAt": "2027-01-01",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/majika/",
+    "skillCard": "光のステージ",
+    "skillCardEffect": "強化後：消費体力削減1、スキルカード使用数追加+1（レッスン中1回）",
+    "abilities": [
+      "初期ダンス上昇+65（無凸+52）",
+      "ダンスSPレッスン終了時、Pポイント獲得量増加+45%（無凸+33%）",
+      "スキルカードサポート発生率+100%（無凸+66.1%）",
+      "ダンスレッスン終了時、ダンス上昇+6（無凸+4）",
+      "相談選択時、ダンス上昇+18（無凸+14）",
+      "イベントによるパラメータ上昇+100%（無凸+50%）"
+    ]
   },
   {
     "id": "support-120",
     "name": "仕事のつもりで臨みなさい",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "type": "ビジュアル",
+    "plan": "フリー",
+    "rarity": "SSR",
+    "acquisition": "配布",
+    "source": "学マス徹底攻略",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/shigotonotsumorideidominasai/",
+    "verifiedAt": "2027-01-01",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/shigotonotsumorideidominasai/",
+    "skillCard": "新生徒会爆誕！",
+    "skillCardEffect": "強化後：レッスン開始時に手札に入り、消費体力減少4ターン、スキルカード使用数追加+1（レッスン中1回）",
+    "abilities": [
+      "初期ビジュアル上昇+65（無凸+52）",
+      "初期Pポイント+30（無凸+20）",
+      "スキルカードサポート発生率+100%（無凸+66.1%）",
+      "ビジュアルレッスン終了時、ビジュアル上昇+4（無凸+3）",
+      "メンタルスキルカード獲得時、ビジュアル上昇+2（無凸+1）",
+      "イベントによるパラメータ上昇+100%（無凸+50%）"
+    ]
   },
   {
     "id": "support-121",
@@ -2522,24 +2553,46 @@ window.GAKUMAS_DATA.supportCards=[
   {
     "id": "support-122",
     "name": "きみは、自慢の生徒です",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "type": "アシスト",
+    "plan": "フリー",
+    "rarity": "SSR",
+    "acquisition": "恒常",
+    "source": "学マス徹底攻略",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/kimiha-jimannoseitodesu/",
+    "verifiedAt": "2027-01-01",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/kimiha-jimannoseitodesu/",
+    "pItem": "信頼の証",
+    "pItemEffect": "おでかけ終了時、体力回復9",
+    "abilities": [
+      "最大体力上昇+9（無凸+6）",
+      "ボーカル・ダンス・ビジュアルすべてのSPレッスン発生率+14%（無凸+10.5%）",
+      "スキルカードサポート発生率+100%（無凸+66.1%）",
+      "SPレッスン終了時、体力回復4（無凸+3）",
+      "試験・オーディション終了時、体力回復8（無凸+6・プロデュース中1回）",
+      "イベントによる体力回復量+100%（無凸+50%）"
+    ]
   },
   {
     "id": "support-123",
     "name": "楽しく悩もう",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "type": "ボーカル",
+    "plan": "センス",
+    "rarity": "SR",
+    "acquisition": "恒常",
+    "source": "学マス徹底攻略",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/tanoshikunayamou/",
+    "verifiedAt": "2027-01-01",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/tanoshikunayamou/",
+    "pItem": "じっくり材料調達",
+    "pItemEffect": "授業・営業終了時、ボーカルが400以上の場合、ボーカル上昇+15（プロデュース中3回）",
+    "abilities": [
+      "ボーカルパラメータボーナス+6.4%",
+      "ボーカルSPレッスン終了時、ボーカル上昇+13",
+      "スキルカードサポート発生率+100%",
+      "授業・営業終了時、ボーカル上昇+5",
+      "やる気効果のスキルカード獲得時、ボーカル上昇+3",
+      "イベントによるパラメータ上昇+100%"
+    ]
   },
   {
     "id": "support-124",
