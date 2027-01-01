@@ -459,6 +459,31 @@ window.GAKUMAS_DATA.idealDecks={
       "confidence": "source-listed",
       "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=2142.1975.2052.2002.1993.215&idol=3282",
       "note": "攻略ページ掲載の理想編成。"
+    },
+    {
+      "id": "ideal-hiro-me",
+      "idolId": "hiro-18",
+      "idolName": "〖め〗篠澤広",
+      "scenario": "H.I.F",
+      "cards": [
+        "support-056",
+        "support-012",
+        "support-013",
+        "support-039",
+        "support-064",
+        "support-054"
+      ],
+      "cardNames": [
+        "放っておけない気になる子",
+        "わたしに、まかせて",
+        "もうすぐ本番ですね",
+        "なぜこんなところにッ！？",
+        "よくやったな、倉本。",
+        "いつまでも続けばいいのに"
+      ],
+      "confidence": "source-listed",
+      "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=1984.61.2142.2049.1960.1993&idol=3059",
+      "note": "攻略ページ掲載の理想編成。"
     }
   ]
 };

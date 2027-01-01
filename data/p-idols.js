@@ -368,15 +368,22 @@ window.GAKUMAS_DATA.idols=[
     "name": "篠澤広",
     "kana": "",
     "pIdol": "め",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "effect": "未確認",
+    "plan": "アノマリー",
+    "rarity": "SSR",
+    "effect": "全力",
     "color": "#b7c9e8",
     "dark": "#46556e",
     "initial": "篠",
     "source": "学マス徹底攻略 Pアイドル一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "acquisition": "恒常",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/me-shinosawahiro/",
+    "skillCards": [
+      "わたしは、風！"
+    ],
+    "skillCard": "わたしは、風！",
+    "pItem": "止まない嵐"
   },
   {
     "id": "sena-19",
