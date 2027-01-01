@@ -332,6 +332,31 @@ window.GAKUMAS_DATA.idealDecks={
       "confidence": "source-listed",
       "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=1984.2142.1960.2049.1993.215&idol=4823",
       "note": "攻略ページ掲載の理想編成。"
+    },
+    {
+      "id": "ideal-saki-agitato-hif",
+      "idolId": "saki-15",
+      "idolName": "〖Agitato〗花海咲季",
+      "scenario": "H.I.F",
+      "cards": [
+        "support-060",
+        "support-013",
+        "support-026",
+        "support-042",
+        "support-086",
+        "support-054"
+      ],
+      "cardNames": [
+        "推し活なひととき、だね！",
+        "もうすぐ本番ですね",
+        "上かッ！！",
+        "やっと見つけたぞ！",
+        "そろそろ焼けたかな？",
+        "いつまでも続けばいいのに"
+      ],
+      "confidence": "source-listed",
+      "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=1972.2142.2094.2039.1886.1993&idol=3080",
+      "note": "攻略ページ掲載の理想編成。"
     }
   ]
 };
