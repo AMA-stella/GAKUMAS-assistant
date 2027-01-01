@@ -44,7 +44,38 @@ for (const deck of data.idealDecks?.decks || []) {
     });
   }
 }
-new Function(fs.readFileSync("app.js", "utf8"));
+const appSource = fs.readFileSync("app.js", "utf8");
+new Function(appSource);
+const helperStart = appSource.indexOf("function buildInventoryImportDraft(");
+const helperEnd = appSource.indexOf("\nconst importInventoryCsv=", helperStart);
+assert.ok(helperStart >= 0 && helperEnd > helperStart, "CSV draft builder must exist");
+const buildInventoryImportDraft = vm.runInNewContext(appSource.slice(helperStart, helperEnd) + "\nbuildInventoryImportDraft", {});
+const currentInventory = {
+  cards: [{ id: "owned-1", catalogId: "card-1", name: "テストカード", dupe: 1, level: 20, owned: true, performanceByProgress: { "1-20": { sp: { Vo: 12 } } } }],
+  skillInventory: [{ id: "skill-1", name: "スキル", category: "好調", count: 2, note: "既存メモ" }],
+  drinkInventory: [],
+};
+const catalog = [{ id: "card-1", name: "テストカード" }];
+const rows = [
+  { kind: "サポートカード", name: " テストカード ", dupe: 2, level: 30, owned: true },
+  { kind: "スキルカード", name: "スキル", category: "好調", count: 3, note: "更新メモ" },
+  { kind: "Pドリンク", name: "お茶", count: 2, note: "" },
+  { kind: "Pドリンク", name: " お茶 ", count: 1, note: "" },
+];
+const draft = buildInventoryImportDraft(rows, currentInventory, catalog, (() => { let id = 0; return () => "test-" + (++id); })());
+assert.equal(draft.added, 1, "only one new unique drink should be added");
+assert.equal(draft.updated, 3, "existing card, skill and repeated drink rows should update");
+assert.equal(draft.cards[0].dupe, 2);
+assert.deepEqual(JSON.parse(JSON.stringify(draft.cards[0].performanceByProgress)), { "1-20": { sp: { Vo: 12 } } }, "blank performance data must preserve existing metrics");
+assert.equal(draft.skillInventory[0].count, 5);
+assert.equal(draft.skillInventory[0].note, "更新メモ");
+assert.equal(draft.drinkInventory[0].count, 3);
+assert.equal(currentInventory.cards[0].dupe, 1, "draft building must not mutate live state");
+assert.equal(currentInventory.skillInventory[0].count, 2, "draft building must not mutate live state");
+assert.throws(() => buildInventoryImportDraft([{ kind: "不明", name: "bad" }], currentInventory, catalog), /不正/, "invalid input must fail before state mutation");
+const capped = buildInventoryImportDraft([{ kind: "Pドリンク", name: "上限", count: 10 }], { cards: [], skillInventory: [], drinkInventory: [{ id: "cap", name: "上限", count: 995 }] }, [], () => "cap-new");
+assert.equal(capped.drinkInventory[0].count, 999, "drink inventory count must remain capped at 999");
+
 const html = fs.readFileSync("index.html", "utf8");
 const appIndex = html.indexOf('src="./app.js"');
 assert.ok(appIndex > -1, "app.js must be loaded");
