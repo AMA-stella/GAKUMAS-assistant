@@ -15,7 +15,6 @@ const unique = (items, field, label) => {
   assert.equal(new Set(values).size, values.length, label + " IDs/names must be unique");
 };
 unique(data.idols, "id", "P-idols");
-console.log("Support card ID diagnostics:", data.supportCards.length, data.supportCards.map((x,i)=>({i,id:x?.id,name:x?.name})).filter(x=>!x.id));
 unique(data.supportCards, "id", "Support cards");
 unique(data.supportCards, "name", "Support card names");
 const cardIds = new Set(data.supportCards.map(x => x.id));
