@@ -204,3 +204,32 @@ for (const file of ["data/p-idols.js", "data/support-cards.js", "data/ideal-deck
   assert.ok(fs.readFileSync("sw.js", "utf8").includes("./" + file), file + " must be precached");
 }
 console.log("Validation passed:", data.idols.length, "P-idols,", data.supportCards.length, "support cards,", (data.idealDecks?.decks || []).length, "ideal decks.");
+
+const historyImportStart=appSource.indexOf("function buildHistoryCsvImportDraft(");
+const historyImportEnd=appSource.indexOf("\\nfunction commitHistoryCsvImport(",historyImportStart);
+assert.ok(historyImportStart>=0&&historyImportEnd>historyImportStart,"history CSV import draft helper must exist");
+const buildHistoryCsvImportDraft=vm.runInNewContext(appSource.slice(historyImportStart,historyImportEnd)+"\\nbuildHistoryCsvImportDraft",{});
+const importedHistory=buildHistoryCsvImportDraft([
+["記録ID","日付","アイドル名","Pアイドル名・衣装","シナリオ","Vo","Da","Vi","最終スコア","評価ランク","お気に入り","メモ"],
+["h-existing","2027-01-02","花海咲季","衣装A","N.I.A","100","200","300","25000","SSS","はい",'引用,"あり"\\n二行目'],
+["","2027-01-01","月村手毬","","初","0","0","0","1000","A","いいえ","新規"]
+], [{id:"h-existing",createdAt:123,score:1,memo:"old"}], (()=>{let n=0;return()=>"new-"+(++n)})());
+assert.equal(importedHistory.added,1);
+assert.equal(importedHistory.updated,1);
+assert.equal(importedHistory.history[0].createdAt,123,"updating an existing ID preserves its original creation timestamp");
+assert.equal(importedHistory.history[0].score,25000);
+assert.equal(importedHistory.history[0].memo,'引用,"あり"\\n二行目');
+assert.equal(importedHistory.history[1].id,"new-1");
+assert.equal(importedHistory.history[1].rankScore,6);
+assert.throws(()=>buildHistoryCsvImportDraft([["記録ID","日付","アイドル名","Pアイドル名・衣装","シナリオ","Vo","Da","Vi","最終スコア","評価ランク","お気に入り","メモ"],["x","2027-02-30","咲季","","初","0","0","0","0","","いいえ",""]],[]),/日付が不正/);
+assert.throws(()=>buildHistoryCsvImportDraft([["記録ID","日付","アイドル名","Pアイドル名・衣装","シナリオ","Vo","Da","Vi","最終スコア","評価ランク","お気に入り","メモ"],["x","2027-01-01","咲季","","初","-1","0","0","0","","いいえ",""]],[]),/Voは0以上/);
+assert.throws(()=>buildHistoryCsvImportDraft([["記録ID","日付","アイドル名","Pアイドル名・衣装","シナリオ","Vo","Da","Vi","最終スコア","評価ランク","お気に入り","メモ"],["x","2027-01-01","咲季","","初","0","0","0","0","","いいえ",""],["x","2027-01-02","手毬","","初","0","0","0","0","","いいえ",""]],[]),/記録IDが重複/);
+const importLive={history:[{id:"old"}],plv:10};let importSaved="";
+const importStorage={setItem(k,v){importSaved=v}};
+const importDraft={history:[{id:"new"}],added:1,updated:0};
+commitHistoryCsvImport(importDraft,importLive,importStorage,"key");
+assert.equal(importLive.history[0].id,"new");
+assert.equal(JSON.parse(importSaved).plv,10);
+const importFailureState={history:[{id:"safe"}],plv:10};
+assert.throws(()=>commitHistoryCsvImport(importDraft,importFailureState,{setItem(){throw Error("quota")}},"key"),/quota/);
+assert.equal(importFailureState.history[0].id,"safe","storage failure must not mutate history");
