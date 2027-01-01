@@ -16,6 +16,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Validate application data and JavaScript
+        run: node scripts/validate-data.js
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
