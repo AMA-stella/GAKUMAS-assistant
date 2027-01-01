@@ -1,4 +1,4 @@
-/* Pアイドル一覧。2027-01-01時点で攻略DB掲載171件を登録。性能等の未照合項目は未確認と表示する。 */
+/* Pアイドル一覧。攻略DB掲載171件。性能等は照合できた範囲のみ記録。 */
 window.GAKUMAS_DATA=window.GAKUMAS_DATA||{};
 window.GAKUMAS_DATA.idols=[
   {
@@ -6,15 +6,19 @@ window.GAKUMAS_DATA.idols=[
     "name": "紫雲清夏",
     "kana": "",
     "pIdol": "ガラクタロード",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "effect": "未確認",
+    "plan": "アノマリー",
+    "rarity": "SSR",
+    "effect": "全力",
     "color": "#f0a7b7",
     "dark": "#714252",
     "initial": "紫",
     "source": "学マス徹底攻略 Pアイドル一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2026-12-21",
+    "acquisition": "フェス限定",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/garakutarodo-shiunsumika/",
+    "skillCard": "未来に向かうために",
+    "pItem": "踏み出した輝き"
   },
   {
     "id": "mao-2",
