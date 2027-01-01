@@ -40,15 +40,24 @@ window.GAKUMAS_DATA.idols=[
     "name": "花海佑芽",
     "kana": "",
     "pIdol": "ガラクタロード",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "effect": "未確認",
+    "plan": "センス",
+    "rarity": "SSR",
+    "effect": "好調",
     "color": "#f2a17f",
     "dark": "#714b3d",
     "initial": "花",
     "source": "学マス徹底攻略 Pアイドル一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2026-12-27",
+    "acquisition": "フェス限定",
+    "skillCards": [
+      "叶えた夢は、いまも",
+      "皆さんを夢中に",
+      "皆さんを夢中に（輝）"
+    ],
+    "skillCard": "叶えた夢は、いまも／皆さんを夢中に／皆さんを夢中に（輝）",
+    "pItem": "燃え上がる輝き",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/garakutarodo-hanamiume/"
   },
   {
     "id": "kotone-4",
