@@ -523,15 +523,22 @@ window.GAKUMAS_DATA.idols=[
     "name": "月村手毬",
     "kana": "",
     "pIdol": "ねえ、言っちゃうよ。",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "effect": "未確認",
+    "plan": "アノマリー",
+    "rarity": "SSR",
+    "effect": "強気",
     "color": "#a7c9f4",
     "dark": "#354e77",
     "initial": "月",
     "source": "学マス徹底攻略 Pアイドル一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "acquisition": "グラビア限定",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/nee-itchauyo-tsukimuratemari/",
+    "skillCards": [
+      "夏風の通り道"
+    ],
+    "skillCard": "夏風の通り道",
+    "pItem": "夏を編んだ影"
   },
   {
     "id": "tsubame-26",

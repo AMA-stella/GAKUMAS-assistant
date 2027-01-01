@@ -659,6 +659,31 @@ window.GAKUMAS_DATA.idealDecks={
       "confidence": "source-listed",
       "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=2142.1975.2027.2002.1993.215&idol=3010",
       "note": "攻略ページ掲載の理想編成。"
+    },
+    {
+      "id": "ideal-temari-neeitchauyo-hif",
+      "idolId": "temari-25",
+      "idolName": "〖「ねえ、言っちゃうよ。」〗月村手毬",
+      "scenario": "H.I.F",
+      "cards": [
+        "support-056",
+        "support-013",
+        "support-064",
+        "support-039",
+        "support-054",
+        "support-202"
+      ],
+      "cardNames": [
+        "放っておけない気になる子",
+        "もうすぐ本番ですね",
+        "よくやったな、倉本。",
+        "なぜこんなところにッ！？",
+        "いつまでも続けばいいのに",
+        "ふわふわでワクワク"
+      ],
+      "confidence": "source-listed",
+      "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=1984.2142.1960.2049.1993.215&idol=2998",
+      "note": "攻略ページ掲載の理想編成。"
     }
   ]
 };
