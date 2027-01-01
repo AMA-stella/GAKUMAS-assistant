@@ -643,13 +643,22 @@ window.GAKUMAS_DATA.supportCards=[
   {
     "id": "support-050",
     "name": "ｖギャルピーーースッｖ",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
+    "type": "ボーカル",
+    "plan": "アノマリー",
+    "rarity": "SSR",
     "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "source": "学マス徹底攻略 サポカ能力検索",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?card=372",
+    "verifiedAt": "2027-01-01",
+    "abilities": [
+      "初期Vo+65",
+      "Vo SPレッスン発生率+28%",
+      "スキルカードサポート発生率+100%",
+      "活動支給・差し入れ選択時Vo+17",
+      "スキルカード削除時Vo+11",
+      "イベントによるパラメータ上昇+100%"
+    ],
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?card=372"
   },
   {
     "id": "support-051",
@@ -731,13 +740,22 @@ window.GAKUMAS_DATA.supportCards=[
   {
     "id": "support-056",
     "name": "放っておけない気になる子",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
+    "type": "ボーカル",
+    "plan": "アノマリー",
+    "rarity": "SSR",
     "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "source": "学マス徹底攻略 サポカ能力検索",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?card=5156",
+    "verifiedAt": "2027-01-01",
+    "abilities": [
+      "初期Vo+65",
+      "活動支給・差し入れ選択時Vo+17",
+      "スキルカード削除時Vo+11",
+      "スキルカードサポート発生率+100%",
+      "相談でPドリンク交換後Vo+11",
+      "イベントによるパラメータ上昇+100%"
+    ],
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?card=5156"
   },
   {
     "id": "support-057",
@@ -830,13 +848,22 @@ window.GAKUMAS_DATA.supportCards=[
   {
     "id": "support-064",
     "name": "よくやったな、倉本。",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
+    "type": "ダンス",
+    "plan": "アノマリー",
+    "rarity": "SSR",
     "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "source": "学マス徹底攻略 サポカ能力検索",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?card=5568",
+    "verifiedAt": "2027-01-01",
+    "abilities": [
+      "初期Da+65",
+      "Da SPレッスン発生率+28%",
+      "Da SPレッスン終了時Da+17",
+      "スキルカードサポート発生率+100%",
+      "Pドリンク獲得時Da+5",
+      "イベントによるパラメータ上昇+100%"
+    ],
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?card=5568"
   },
   {
     "id": "support-065",
