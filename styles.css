@@ -79,3 +79,6 @@
 
 /* Inventory search feedback and one-tap reset */
 .inventory-search-tools{display:flex;align-items:center;gap:8px;margin:4px 0 2px}.inventory-search-tools .inventory-search{flex:1;min-width:0;margin:0}.inventory-clear{flex:0 0 auto;white-space:nowrap;padding:11px 12px}.inventory-search-status{min-height:14px;margin:2px 2px 8px;color:var(--muted);font-size:9px}.inventory-clear:focus-visible{outline:2px solid #c49bff;outline-offset:2px}
+
+
+.inventory-filter-tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:5px 0 2px}.inventory-filter-tools label{display:grid;gap:5px;color:var(--muted);font-size:9px}.inventory-filter{min-width:0;padding:9px 8px;font-size:10px}.inventory-filter-tools:has(#drinkInventorySort){grid-template-columns:1fr}@media(max-width:350px){.inventory-filter-tools{grid-template-columns:1fr}}
