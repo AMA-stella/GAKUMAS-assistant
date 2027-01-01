@@ -105,6 +105,31 @@ window.GAKUMAS_DATA.idealDecks={
       "confidence": "source-listed",
       "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=2142.1972.1886.6301.2039.1993&idol=6197",
       "note": "攻略ページ掲載の理想編成。カード性能・ゲーム内効果の完全な再計算は行わない。"
+    },
+    {
+      "id": "ideal-misuzu-kaisourarabai-hif",
+      "idolId": "misuzu-11",
+      "idolName": "〖海奏ララバイ〗秦谷美鈴",
+      "scenario": "H.I.F",
+      "cards": [
+        "support-008",
+        "support-046",
+        "support-058",
+        "support-051",
+        "support-013",
+        "support-054"
+      ],
+      "cardNames": [
+        "みんなも読んでみてっ！",
+        "月村手毬、興味深いわね",
+        "どんな関係なんですか？",
+        "おっと、危ないよ",
+        "もうすぐ本番ですね",
+        "いつまでも続けばいいのに"
+      ],
+      "confidence": "source-listed",
+      "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=5075.2023.1978.2005.2142.1993&idol=6019",
+      "note": "攻略ページ掲載の理想編成。カード性能・ゲーム内効果の完全な再計算は行わない。"
     }
   ]
 };

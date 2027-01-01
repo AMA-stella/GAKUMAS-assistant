@@ -169,15 +169,22 @@ window.GAKUMAS_DATA.idols=[
     "name": "秦谷美鈴",
     "kana": "",
     "pIdol": "ガラクタロード",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "effect": "未確認",
+    "plan": "ロジック",
+    "rarity": "SSR",
+    "effect": "やる気",
     "color": "#a8c8a2",
     "dark": "#425c49",
     "initial": "秦",
     "source": "学マス徹底攻略 Pアイドル一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "acquisition": "恒常",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/kaisourarabai-hatayamisuzu/",
+    "skillCards": [
+      "海底のゆりかご"
+    ],
+    "skillCard": "海底のゆりかご",
+    "pItem": "零れ落ちるメロディ"
   },
   {
     "id": "china-12",
