@@ -94,15 +94,22 @@ window.GAKUMAS_DATA.idols=[
     "name": "姫崎莉波",
     "kana": "",
     "pIdol": "標",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "effect": "未確認",
+    "plan": "センス",
+    "rarity": "SSR",
+    "effect": "集中",
     "color": "#f0a7b7",
     "dark": "#714252",
     "initial": "姫",
     "source": "学マス徹底攻略 Pアイドル一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "acquisition": "恒常",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/shirube-himesakirinami/",
+    "skillCards": [
+      "私のなりたい姿"
+    ],
+    "skillCard": "私のなりたい姿",
+    "pItem": "幸せの標"
   },
   {
     "id": "temari-7",
