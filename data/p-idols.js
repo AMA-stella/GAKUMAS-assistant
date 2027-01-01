@@ -295,22 +295,15 @@ window.GAKUMAS_DATA.idols=[
     "name": "花海咲季",
     "kana": "",
     "pIdol": "Agitato",
-    "plan": "ロジック",
-    "rarity": "SSR",
-    "effect": "やる気",
+    "plan": "未確認",
+    "rarity": "未確認",
+    "effect": "未確認",
     "color": "#f3a0c5",
     "dark": "#69405d",
     "initial": "花",
     "source": "学マス徹底攻略 Pアイドル一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/",
-    "verifiedAt": "2027-01-01",
-    "acquisition": "グラビア限定",
-    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/agitato-hanamisaki/",
-    "skillCards": [
-      "スイートトラップ♡"
-    ],
-    "skillCard": "スイートトラップ♡",
-    "pItem": "規格外の魅力"
+    "verifiedAt": "2027-01-01"
   },
   {
     "id": "ume-16",
@@ -482,15 +475,23 @@ window.GAKUMAS_DATA.idols=[
     "name": "花海咲季",
     "kana": "",
     "pIdol": "ガラクタロード",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "effect": "未確認",
+    "plan": "アノマリー",
+    "rarity": "SSR",
+    "effect": "強気",
     "color": "#f3a0c5",
     "dark": "#69405d",
     "initial": "花",
     "source": "学マス徹底攻略 Pアイドル一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "acquisition": "フェス限定",
+    "skillCards": [
+      "手を伸ばした先に",
+      "わたしの人生を込めて"
+    ],
+    "skillCard": "手を伸ばした先に／わたしの人生を込めて",
+    "pItem": "不屈の輝き",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/garakutarodo-hanamisaki/"
   },
   {
     "id": "ume-28",
@@ -977,15 +978,22 @@ window.GAKUMAS_DATA.idols=[
     "name": "篠澤広",
     "kana": "",
     "pIdol": "ミラクルナナウ(ﾟ∀ﾟ)！",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "effect": "未確認",
+    "plan": "アノマリー",
+    "rarity": "SSR",
+    "effect": "全力",
     "color": "#b7c9e8",
     "dark": "#46556e",
     "initial": "篠",
     "source": "学マス徹底攻略 Pアイドル一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "acquisition": "ライブツアー限定",
+    "skillCards": [
+      "でこれーとまじっく"
+    ],
+    "skillCard": "でこれーとまじっく",
+    "pItem": "たこやきテクノドッグ",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/mirakurunanau-shinosawahiro/"
   },
   {
     "id": "sumika-61",

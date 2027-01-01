@@ -37,7 +37,7 @@ window.GAKUMAS_DATA.idealDecks={
       "id": "ideal-source-2",
       "idolId": "hiro-60",
       "idolName": "〖ミラクルナナウ(ﾟ∀ﾟ)！〗篠澤広",
-      "scenario": "未確認",
+      "scenario": "H.I.F",
       "cards": [
         "support-056",
         "support-050",
@@ -56,13 +56,14 @@ window.GAKUMAS_DATA.idealDecks={
       ],
       "confidence": "source-listed",
       "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=1984.2008.2049.1960.1993.2042&idol=2733",
-      "note": "攻略サイトのサポカ編成シミュレーターに表示された理想編成。シナリオはページ上で特定できないため未確認。"
+      "note": "攻略サイトのサポカ編成シミュレーターに表示された理想編成。シナリオはページ上で特定できないため未確認。",
+      "sourceNote": "Pアイドル評価ページ内「おすすめサポカ編成（HIF）」を参照。"
     },
     {
       "id": "ideal-source-3",
       "idolId": "saki-27",
       "idolName": "〖ガラクタロード〗花海咲季",
-      "scenario": "未確認",
+      "scenario": "H.I.F",
       "cards": [
         "support-056",
         "support-013",
@@ -81,7 +82,8 @@ window.GAKUMAS_DATA.idealDecks={
       ],
       "confidence": "source-listed",
       "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=1984.2142.1960.2049.1993.215&idol=2982",
-      "note": "攻略サイトのサポカ編成シミュレーターに表示された理想編成。シナリオはページ上で特定できないため未確認。"
+      "note": "攻略サイトのサポカ編成シミュレーターに表示された理想編成。シナリオはページ上で特定できないため未確認。",
+      "sourceNote": "Pアイドル評価ページ内「おすすめサポカ編成（HIF）」を参照。"
     },
     {
       "id": "ideal-kotone-garakutarodo-hif",
@@ -331,31 +333,6 @@ window.GAKUMAS_DATA.idealDecks={
       ],
       "confidence": "source-listed",
       "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=1984.2142.1960.2049.1993.215&idol=4823",
-      "note": "攻略ページ掲載の理想編成。"
-    },
-    {
-      "id": "ideal-saki-agitato-hif",
-      "idolId": "saki-15",
-      "idolName": "〖Agitato〗花海咲季",
-      "scenario": "H.I.F",
-      "cards": [
-        "support-060",
-        "support-013",
-        "support-026",
-        "support-042",
-        "support-086",
-        "support-054"
-      ],
-      "cardNames": [
-        "推し活なひととき、だね！",
-        "もうすぐ本番ですね",
-        "上かッ！！",
-        "やっと見つけたぞ！",
-        "そろそろ焼けたかな？",
-        "いつまでも続けばいいのに"
-      ],
-      "confidence": "source-listed",
-      "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=1972.2142.2094.2039.1886.1993&idol=3080",
       "note": "攻略ページ掲載の理想編成。"
     }
   ]
