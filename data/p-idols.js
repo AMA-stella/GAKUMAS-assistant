@@ -295,15 +295,22 @@ window.GAKUMAS_DATA.idols=[
     "name": "花海咲季",
     "kana": "",
     "pIdol": "Agitato",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "effect": "未確認",
+    "plan": "ロジック",
+    "rarity": "SSR",
+    "effect": "やる気",
     "color": "#f3a0c5",
     "dark": "#69405d",
     "initial": "花",
     "source": "学マス徹底攻略 Pアイドル一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "acquisition": "グラビア限定",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/agitato-hanamisaki/",
+    "skillCards": [
+      "スイートトラップ♡"
+    ],
+    "skillCard": "スイートトラップ♡",
+    "pItem": "規格外の魅力"
   },
   {
     "id": "ume-16",
