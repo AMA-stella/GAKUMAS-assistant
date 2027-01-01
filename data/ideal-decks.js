@@ -559,6 +559,31 @@ window.GAKUMAS_DATA.idealDecks={
       "confidence": "source-listed",
       "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=2066.1972.2094.2039.1886.1993&idol=3028",
       "note": "攻略ページ掲載の理想編成。"
+    },
+    {
+      "id": "ideal-sena-garakutarodo-hif",
+      "idolId": "sena-19",
+      "idolName": "〖ガラクタロード〗十王星南",
+      "scenario": "H.I.F",
+      "cards": [
+        "support-013",
+        "support-060",
+        "support-096",
+        "support-074",
+        "support-086",
+        "support-054"
+      ],
+      "cardNames": [
+        "もうすぐ本番ですね",
+        "推し活なひととき、だね！",
+        "夏を満喫するわよ！",
+        "あなたたちのことが好き",
+        "そろそろ焼けたかな？",
+        "いつまでも続けばいいのに"
+      ],
+      "confidence": "source-listed",
+      "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=2142.1972.1854.1928.1886.1993&idol=3050",
+      "note": "攻略ページ掲載の理想編成。"
     }
   ]
 };
