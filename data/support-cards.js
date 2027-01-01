@@ -2707,35 +2707,66 @@ window.GAKUMAS_DATA.supportCards=[
   {
     "id": "support-129",
     "name": "激辛！　初星カレー！！",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
+    "type": "ダンス",
+    "plan": "アノマリー",
+    "rarity": "SR",
     "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "source": "学マス徹底攻略",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?card=1928",
+    "verifiedAt": "2027-01-01",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?card=1928",
+    "abilities": [
+      "初期ダンス上昇+49",
+      "ダンスSPレッスン発生率+21%",
+      "スキルカードサポート発生率+100%",
+      "おでかけ終了時、ダンス上昇+26（プロデュース中2回）",
+      "スキルカード獲得時、所持している温存効果のスキルカードが8枚以上の場合、ダンス上昇+16（プロデュース中4回）",
+      "イベントによるパラメータ上昇+100%"
+    ]
   },
   {
     "id": "support-130",
     "name": "おやすみのふたり",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "type": "ボーカル",
+    "plan": "センス",
+    "rarity": "SR",
+    "acquisition": "グラビア限定",
+    "source": "学マス徹底攻略",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/oyasuminofutari/",
+    "verifiedAt": "2027-01-01",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/oyasuminofutari/",
+    "skillCard": "のんびりすやすや",
+    "skillCardEffect": "強化後：消費-0、以降3ターンの間、ターン終了時に集中+2（レッスン中1回）",
+    "abilities": [
+      "初期ボーカル上昇+49",
+      "ボーカルSPレッスン発生率+21%",
+      "スキルカードサポート発生率+100%",
+      "ボーカルSPレッスン終了時、ボーカル上昇+13",
+      "SPレッスン終了時、所持スキルカードが20枚以上の場合、ボーカル上昇+15（プロデュース中4回）",
+      "イベントによるパラメータ上昇+100%"
+    ]
   },
   {
     "id": "support-131",
     "name": "こんにゃくなきもだめし",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "type": "ボーカル",
+    "plan": "アノマリー",
+    "rarity": "SR",
+    "acquisition": "グラビア限定",
+    "source": "学マス徹底攻略",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/konnyakunakimodameshi/",
+    "verifiedAt": "2027-01-01",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/konnyakunakimodameshi/",
+    "pItem": "きっちりファン装備",
+    "pItemEffect": "試験・オーディション終了時、ボーカルが700以上の場合、ボーカル上昇+20、体力回復5（プロデュース中2回）",
+    "abilities": [
+      "初期ボーカル上昇+49",
+      "ボーカルSPレッスン発生率+21%",
+      "スキルカードサポート発生率+100%",
+      "ボーカルSPレッスン終了時、ボーカル上昇+13",
+      "SPレッスン終了時、所持スキルカードが20枚以上の場合、ボーカル上昇+15（プロデュース中4回）",
+      "イベントによるパラメータ上昇+100%"
+    ]
   },
   {
     "id": "support-132",
@@ -2751,24 +2782,44 @@ window.GAKUMAS_DATA.supportCards=[
   {
     "id": "support-133",
     "name": "ずっしりスイカでりしゃす",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "type": "ダンス",
+    "plan": "ロジック",
+    "rarity": "SR",
+    "acquisition": "ライブツアー限定",
+    "source": "学マス徹底攻略",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/zusshirisuikaderishasu/",
+    "verifiedAt": "2027-01-01",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/zusshirisuikaderishasu/",
+    "pItem": "ドキドキ目隠し",
+    "pItemEffect": "SPレッスン終了時、ダンスが700以上の場合、ダンス上昇+20、体力回復2（プロデュース中3回）",
+    "abilities": [
+      "ダンスパラメータボーナス+6.4%（無凸+4.4%）",
+      "好印象効果のスキルカード獲得時、ダンス上昇+3（無凸+2）",
+      "スキルカードサポート発生率+100%（無凸+59.2%）",
+      "SPレッスン終了時、所持スキルカードが20枚以上の場合、ダンス上昇+15（無凸+8・プロデュース中4回）",
+      "スキルカード獲得時、ダンス上昇+2（無凸+1）",
+      "イベントによるパラメータ上昇+100%（無凸+50%）"
+    ]
   },
   {
     "id": "support-134",
     "name": "ゆるるんあくび顔",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
+    "type": "ビジュアル",
+    "plan": "アノマリー",
+    "rarity": "SR",
     "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "source": "学マス徹底攻略",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?card=1897",
+    "verifiedAt": "2027-01-01",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?card=1897",
+    "abilities": [
+      "ビジュアルパラメータボーナス+6.4%",
+      "ビジュアルSPレッスン終了時、ビジュアル上昇+13",
+      "活動支給・差し入れ選択時、ビジュアル上昇+26（プロデュース中2回）",
+      "スキルカードサポート発生率+100%",
+      "温存効果のスキルカード獲得時、ビジュアル上昇+3",
+      "イベントによるパラメータ上昇+100%"
+    ]
   },
   {
     "id": "support-135",
