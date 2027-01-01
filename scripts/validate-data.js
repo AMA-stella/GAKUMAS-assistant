@@ -184,7 +184,7 @@ assert.equal(roundTripDraft.drinkInventory[0].name,"元気ドリンク");
 assert.equal(roundTripDraft.drinkInventory[0].count,4);
 
 const historyHelperStart=appSource.indexOf("function buildHistoryCsvRows(");
-const historyHelperEnd=appSource.indexOf("\\nfunction history()",historyHelperStart);
+const historyHelperEnd=appSource.indexOf("function history()",historyHelperStart);
 assert.ok(historyHelperStart>=0&&historyHelperEnd>historyHelperStart,"history CSV row builder must exist");
 const buildHistoryCsvRows=vm.runInNewContext(appSource.slice(historyHelperStart,historyHelperEnd)+"\\nbuildHistoryCsvRows",{});
 const historyRows=buildHistoryCsvRows([{id:"h-1",date:"2027-01-02",idol:"=HYPERLINK(1)",pIdol:"カード,特別",scenario:"N.I.A",vo:1200,da:1300,vi:1400,score:25000,rank:"SSS",favorite:true,memo:'メモ,"引用"\\n2行目'},{id:"h-2",idol:"花海咲季",favorite:false}]);
