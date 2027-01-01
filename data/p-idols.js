@@ -763,15 +763,22 @@ window.GAKUMAS_DATA.idols=[
     "name": "秦谷美鈴",
     "kana": "",
     "pIdol": "VEIL",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "effect": "未確認",
+    "plan": "アノマリー",
+    "rarity": "SSR",
+    "effect": "強気",
     "color": "#a8c8a2",
     "dark": "#425c49",
     "initial": "秦",
     "source": "学マス徹底攻略 Pアイドル一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "acquisition": "恒常",
+    "skillCards": [
+      "教えてあげる"
+    ],
+    "skillCard": "教えてあげる",
+    "pItem": "夜空を従える花",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/veil-hatayamisuzu/"
   },
   {
     "id": "ume-38",

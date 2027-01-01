@@ -784,6 +784,31 @@ window.GAKUMAS_DATA.idealDecks={
       "confidence": "source-listed",
       "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=2005.2122.2094.2039.1886.1993&idol=2975",
       "note": "攻略ページ掲載の理想編成。"
+    },
+    {
+      "id": "ideal-misuzu-veil-hif",
+      "idolId": "misuzu-37",
+      "idolName": "〖VEIL〗秦谷美鈴",
+      "scenario": "H.I.F",
+      "cards": [
+        "support-056",
+        "support-013",
+        "support-064",
+        "support-039",
+        "support-054",
+        "support-202"
+      ],
+      "cardNames": [
+        "放っておけない気になる子",
+        "もうすぐ本番ですね",
+        "よくやったな、倉本。",
+        "なぜこんなところにッ！？",
+        "いつまでも続けばいいのに",
+        "ふわふわでワクワク"
+      ],
+      "confidence": "source-listed",
+      "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=1984.2142.1960.2049.1993.215&idol=2902",
+      "sourceNote": "秦谷美鈴の評価ページ内「おすすめサポカ編成（HIF）」を参照。"
     }
   ]
 };
