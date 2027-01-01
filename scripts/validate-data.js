@@ -186,7 +186,7 @@ assert.equal(roundTripDraft.drinkInventory[0].count,4);
 const historyHelperStart=appSource.indexOf("function buildHistoryCsvRows(");
 const historyHelperEnd=appSource.indexOf("function history()",historyHelperStart);
 assert.ok(historyHelperStart>=0&&historyHelperEnd>historyHelperStart,"history CSV row builder must exist");
-const buildHistoryCsvRows=vm.runInNewContext(appSource.slice(historyHelperStart,historyHelperEnd)+"\\nbuildHistoryCsvRows",{});
+const buildHistoryCsvRows=vm.runInNewContext(appSource.slice(historyHelperStart,historyHelperEnd)+"\nbuildHistoryCsvRows",{});
 const historyRows=buildHistoryCsvRows([{id:"h-1",date:"2027-01-02",idol:"=HYPERLINK(1)",pIdol:"カード,特別",scenario:"N.I.A",vo:1200,da:1300,vi:1400,score:25000,rank:"SSS",favorite:true,memo:'メモ,"引用"\\n2行目'},{id:"h-2",idol:"花海咲季",favorite:false}]);
 assert.equal(historyRows.length,3,"history export must include every visible record");
 assert.deepEqual(JSON.parse(JSON.stringify(historyRows[0])),["記録ID","日付","アイドル名","Pアイドル名・衣装","シナリオ","Vo","Da","Vi","最終スコア","評価ランク","お気に入り","メモ"]);
