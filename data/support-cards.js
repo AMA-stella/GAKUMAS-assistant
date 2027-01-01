@@ -1,6 +1,6 @@
 /* サポートカード名一覧。個別ページで照合した項目のみ記録。 */
 window.GAKUMAS_DATA=window.GAKUMAS_DATA||{};
-window.GAKUMAS_DATA.supportCards=[
+window.GAKUMAS_DATA.supportCards=[[
   {
     "id": "support-001",
     "name": "我々に不可能はないッ！",
@@ -308,112 +308,221 @@ window.GAKUMAS_DATA.supportCards=[
   {
     "id": "support-015",
     "name": "大切な思い出、またひとつ",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "type": "ボーカル",
+    "plan": "センス",
+    "rarity": "SSR",
+    "acquisition": "グラビア限定",
+    "source": "アルテマ性能情報／学マス徹底攻略照合",
+    "sourceUrl": "https://ads.altema.jp/gakumas/sapoka199",
+    "verifiedAt": "2027-01-01",
+    "pItem": "真夏に咲く太陽",
+    "pItemEffect": "集中カード獲得時、Vo900以上でVo+10・カード削除・Rカード獲得（2回）",
+    "abilities": [
+      "Voパラメータボーナス+8.5%",
+      "スキルカード削除時Vo+20（4回）",
+      "スキルカードサポート発生率+100%",
+      "Vo SPレッスン終了時Vo+17",
+      "集中カード8枚以上で獲得時Vo+22（4回）",
+      "イベントによるパラメータ上昇+100%"
+    ],
+    "detailUrl": "https://ads.altema.jp/gakumas/sapoka199"
   },
   {
     "id": "support-016",
     "name": "食レポ、得意かも！",
-    "type": "未確認",
+    "type": "ボーカル",
     "plan": "未確認",
-    "rarity": "未確認",
+    "rarity": "SSR",
     "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "source": "アルテマ性能情報",
+    "sourceUrl": "https://ads.altema.jp/gakumas/sapoka197",
+    "verifiedAt": "2027-01-01",
+    "pItem": "大満足レポート♪",
+    "pItemEffect": "特別指導開始時、Da900以下でVo+25・スキルカード強化・次の特別指導カスタマイズ20%割引（1回）",
+    "abilities": [
+      "Voパラメータボーナス+8.5%",
+      "温存カード8枚以上で獲得時Vo+22（4回）",
+      "スキルカードサポート発生率+100%",
+      "Vo SPレッスン終了時Vo+17",
+      "活動支給・差し入れ選択時Vo+38（2回）",
+      "イベントによるパラメータ上昇+100%"
+    ],
+    "detailUrl": "https://ads.altema.jp/gakumas/sapoka197"
   },
   {
     "id": "support-017",
     "name": "風紀が乱れるぞ！",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "type": "ボーカル",
+    "plan": "アノマリー",
+    "rarity": "SSR",
+    "acquisition": "恒常",
+    "source": "学マス徹底攻略 能力検索",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?card=1998",
+    "verifiedAt": "2027-01-01",
+    "skillCard": "ぴらっ♪",
+    "abilities": [
+      "初期Vo+65",
+      "Vo SPレッスン発生率+28%",
+      "スキルカードサポート発生率+100%",
+      "Vo SPレッスン終了時Vo+17",
+      "相談でスキルカード交換後Vo+21（5回）",
+      "イベントによるパラメータ上昇+100%"
+    ],
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?card=1998"
   },
   {
     "id": "support-018",
     "name": "インタビューお願いします",
-    "type": "未確認",
+    "type": "ビジュアル",
     "plan": "未確認",
-    "rarity": "未確認",
+    "rarity": "SSR",
     "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "source": "アルテマ性能情報",
+    "sourceUrl": "https://ads.altema.jp/gakumas/sapoka194",
+    "verifiedAt": "2027-01-01",
+    "pItem": "注目インタビュー！",
+    "pItemEffect": "温存4回以上でアクティブスキルカードのパラメータ値増加+22（1回）",
+    "abilities": [
+      "Viパラメータボーナス+8.5%",
+      "Vi SPレッスン発生率+28%",
+      "スキルカードサポート発生率+100%",
+      "Vi SPレッスン終了時Vi+17",
+      "温存カード8枚以上で獲得時Vi+22（4回）",
+      "イベントによるパラメータ上昇+100%"
+    ],
+    "detailUrl": "https://ads.altema.jp/gakumas/sapoka194"
   },
   {
     "id": "support-019",
     "name": "次の曲は～ッあの曲だ！！",
-    "type": "未確認",
+    "type": "ボーカル",
     "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
+    "rarity": "SSR",
+    "acquisition": "ライブツアー限定",
+    "source": "学マス徹底攻略 個別ページ",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "pItem": "全力おうえんうちわ",
+    "pItemEffect": "Voレッスン中、元気30以下でアクティブカード使用時、好印象+3・パラメータ上昇量増加10%（5ターン・1回）",
+    "abilities": [
+      "Voパラメータボーナス+8.5%",
+      "スキルカード削除時Vo+20（4回）",
+      "スキルカードサポート発生率+100%",
+      "Vo SPレッスン終了時Vo+17",
+      "好印象カード8枚以上で獲得時Vo+22（4回）",
+      "イベントによるパラメータ上昇+100%"
+    ],
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/tsuginokyokuha-aanokyokuda/"
   },
   {
     "id": "support-020",
     "name": "おでん、通りま～すッ！",
-    "type": "未確認",
+    "type": "ビジュアル",
     "plan": "未確認",
-    "rarity": "未確認",
+    "rarity": "SSR",
     "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "source": "アルテマ性能情報",
+    "sourceUrl": "https://ads.altema.jp/gakumas/sapoka190",
+    "verifiedAt": "2027-01-01",
+    "skillCard": "あつあつはふはふ",
+    "abilities": [
+      "Viパラメータボーナス+8.5%",
+      "スキルカード（SSR）獲得時Vi+6",
+      "スキルカードサポート発生率+100%",
+      "Vi SPレッスン終了時Vi+17",
+      "お出かけ終了時Vi+38（2回）",
+      "イベントによるパラメータ上昇+100%"
+    ],
+    "detailUrl": "https://ads.altema.jp/gakumas/sapoka190"
   },
   {
     "id": "support-021",
     "name": "どーなっちゃうの～？",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
+    "type": "ビジュアル",
+    "plan": "アノマリー",
+    "rarity": "SSR",
+    "acquisition": "ユニット限定",
+    "source": "学マス徹底攻略 個別ページ",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "pItem": "恋心のゆくえ",
+    "pItemEffect": "温存時に元気+3・強気スキルカードを手札に移動（3回）",
+    "abilities": [
+      "Viパラメータボーナス+8.5%",
+      "特別指導開始時Vi+25（3回）",
+      "スキルカードサポート発生率+100%",
+      "Vi SPレッスン終了時Vi+17",
+      "活動支給・差し入れ選択時Vi+38（2回）",
+      "イベントによるパラメータ上昇+100%"
+    ],
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/donatchauno/"
   },
   {
     "id": "support-022",
     "name": "私を楽しませろ",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
+    "type": "ダンス",
+    "plan": "ロジック",
+    "rarity": "SSR",
+    "acquisition": "フェス限定",
+    "source": "学マス徹底攻略 個別ページ",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "skillCard": "お手並み拝見",
+    "abilities": [
+      "Daパラメータボーナス+8.5%（無凸+6.5%）",
+      "Da SPレッスン発生率+28%（無凸+21%）",
+      "スキルカードサポート発生率+100%（無凸+66.1%）",
+      "活動支給・差し入れ選択時Da+38（無凸+28・2回）",
+      "メンタルスキルカード強化時Da+9（無凸+7）",
+      "イベントによるパラメータ上昇+100%（無凸+50%）"
+    ],
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/watashiotanoshimasero/"
   },
   {
     "id": "support-023",
     "name": "私たちも成長していくぞ！",
-    "type": "未確認",
+    "type": "アシスト",
     "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
+    "rarity": "SSR",
+    "acquisition": "フェス限定",
+    "source": "学マス徹底攻略・性能情報",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "pItem": "夢の手助け",
+    "pItemEffect": "特別指導開始時、Pポイント200以上でPポイント+70（1回）",
+    "abilities": [
+      "Vo SPレッスン発生率+28%",
+      "Da SPレッスン発生率+28%",
+      "Vi SPレッスン発生率+28%",
+      "スキルカードサポート発生率+100%",
+      "活動支給・差し入れ選択時Vi+38（2回）",
+      "相談選択時Vo+38（2回）",
+      "おでかけ終了時Da+38（2回）",
+      "イベントによる獲得Pポイント+100%"
+    ],
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card-tier/?maker=1"
   },
   {
     "id": "support-024",
     "name": "……騒々しいお祭りね",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
+    "type": "ビジュアル",
+    "plan": "センス",
+    "rarity": "SSR",
+    "acquisition": "フェス限定",
+    "source": "学マス徹底攻略 能力検索",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "pItem": "想定外のチケット",
+    "pItemEffect": "好調10ターン以上で好調+3・固有スキルカードを手札に移動・使用数追加+1（1回）",
+    "abilities": [
+      "Viパラメータボーナス+8.5%",
+      "Vi SPレッスン終了時Vi+17",
+      "試験・オーディション終了時Vi+22（2回）",
+      "スキルカードサポート発生率+100%",
+      "おでかけ終了時Vi+38（2回）",
+      "イベントによるパラメータ上昇+100%"
+    ],
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?card=1975"
   },
   {
     "id": "support-025",
@@ -2653,4 +2762,4 @@ window.GAKUMAS_DATA.supportCards=[
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
     "verifiedAt": "2027-01-01"
   }
-];
+]];
