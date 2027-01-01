@@ -97,3 +97,6 @@
 
 /* P-idol search refinements */
 .idol-filter-actions{align-items:center;justify-content:space-between;gap:8px}.idol-filter-actions .analytics-note{flex:1;min-width:150px}.idol-filter-actions .action-button{white-space:nowrap}
+
+/* Bulk support-card inventory controls */
+.support-bulk-panel{margin:14px 0}.support-bulk-heading,.support-bulk-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.support-bulk-heading{justify-content:space-between;margin-bottom:10px}.support-bulk-actions .action-button{flex:1 1 auto}.bulk-card-check{display:flex;align-items:center;justify-content:center;min-width:28px;align-self:center}.bulk-card-check input{width:18px;height:18px;accent-color:var(--accent,#7c5ce7)}.danger-action{border-color:#d66;background:transparent}
