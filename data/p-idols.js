@@ -376,15 +376,23 @@ window.GAKUMAS_DATA.idols=[
     "name": "十王星南",
     "kana": "",
     "pIdol": "ガラクタロード",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "effect": "未確認",
+    "plan": "ロジック",
+    "rarity": "SSR",
+    "effect": "好印象",
     "color": "#e8c28a",
     "dark": "#69502d",
     "initial": "十",
     "source": "学マス徹底攻略 Pアイドル一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "acquisition": "フェス限定",
+    "skillCards": [
+      "光り輝く道しるべ",
+      "先へ進む姿"
+    ],
+    "skillCard": "光り輝く道しるべ／先へ進む姿",
+    "pItem": "頂点の輝き",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/garakutarodo-juuousena/"
   },
   {
     "id": "sumika-20",
