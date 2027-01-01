@@ -534,6 +534,31 @@ window.GAKUMAS_DATA.idealDecks={
       "confidence": "source-listed",
       "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=2142.1975.1857.2002.1993.215&idol=3036",
       "note": "攻略ページ掲載の理想編成。"
+    },
+    {
+      "id": "ideal-china-shirube-hif",
+      "idolId": "china-22",
+      "idolName": "〖標〗倉本千奈",
+      "scenario": "H.I.F",
+      "cards": [
+        "support-034",
+        "support-060",
+        "support-026",
+        "support-042",
+        "support-086",
+        "support-054"
+      ],
+      "cardNames": [
+        "思い出の宝箱だ、ね",
+        "推し活なひととき、だね！",
+        "上かッ！！",
+        "やっと見つけたぞ！",
+        "そろそろ焼けたかな？",
+        "いつまでも続けばいいのに"
+      ],
+      "confidence": "source-listed",
+      "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=2066.1972.2094.2039.1886.1993&idol=3028",
+      "note": "攻略ページ掲載の理想編成。"
     }
   ]
 };

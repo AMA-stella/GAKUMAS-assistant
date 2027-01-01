@@ -457,15 +457,22 @@ window.GAKUMAS_DATA.idols=[
     "name": "倉本千奈",
     "kana": "",
     "pIdol": "標",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "effect": "未確認",
+    "plan": "ロジック",
+    "rarity": "SSR",
+    "effect": "やる気",
     "color": "#a6dfc7",
     "dark": "#376a5a",
     "initial": "倉",
     "source": "学マス徹底攻略 Pアイドル一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "acquisition": "恒常",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/shirube-kuramotochina/",
+    "skillCards": [
+      "出発進行ですわ～♪"
+    ],
+    "skillCard": "出発進行ですわ～♪",
+    "pItem": "可能性の標"
   },
   {
     "id": "misuzu-23",
