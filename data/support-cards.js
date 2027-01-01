@@ -2291,24 +2291,46 @@ window.GAKUMAS_DATA.supportCards=[
   {
     "id": "support-109",
     "name": "ぐぬぬぬぬ…………！",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "type": "ダンス",
+    "plan": "フリー",
+    "rarity": "SSR",
+    "acquisition": "恒常",
+    "source": "学マス徹底攻略",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/gununununu/",
+    "verifiedAt": "2027-01-01",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/gununununu/",
+    "pItem": "悔しさの象徴",
+    "pItemEffect": "ダンスレッスン・ダンスターンのみ、ターン開始時にパラメータ上昇量増加50%（1ターン）（レッスン内3回）",
+    "abilities": [
+      "ダンスパラメータボーナス+8.5%（無凸+6.5%）",
+      "ダンスSPレッスン終了時、体力回復7（無凸+5）",
+      "スキルカードサポート発生率+100%（無凸+66.1%）",
+      "活動支給・差し入れ選択時、ダンス上昇+17（無凸+12）",
+      "メンタルスキルカード獲得時、ダンス上昇+3（無凸+2）",
+      "イベントによるパラメータ上昇+100%（無凸+50%）"
+    ]
   },
   {
     "id": "support-110",
     "name": "次の桜の季節には。",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "type": "ボーカル",
+    "plan": "フリー",
+    "rarity": "SSR",
+    "acquisition": "恒常",
+    "source": "学マス徹底攻略",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/tsuginosakuranokisetsuniha/",
+    "verifiedAt": "2027-01-01",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/tsuginosakuranokisetsuniha/",
+    "skillCard": "花萌ゆ季節",
+    "skillCardEffect": "強化後：ランダムな強化済みスキルカードを手札に生成、スキルカード使用数追加+1、次のターンにスキルカードを引く（レッスン中1回）",
+    "abilities": [
+      "ボーカルパラメータボーナス+8.5%（無凸+6.5%）",
+      "初期Pポイント+40（無凸+30）",
+      "スキルカードサポート発生率+100%（無凸+66.1%）",
+      "ボーカルレッスン終了時、ボーカル上昇+6（無凸+4）",
+      "スキルカード強化時、ボーカル上昇+4（無凸+3）",
+      "イベントによるパラメータ上昇+100%（無凸+50%）"
+    ]
   },
   {
     "id": "support-111",
