@@ -91,3 +91,6 @@
 
 /* Support-card rarity filter layout */
 #ownedSupportRarity{min-width:0}
+
+/* CSV inventory import/export controls */
+.inventory-csv-actions{display:flex;flex-wrap:wrap;gap:7px;align-items:center}.inventory-csv-actions .action-button,.inventory-csv-actions .primary-button{font-size:10px;padding:9px 11px}.inventory-csv-preview{margin:10px 0;line-height:1.7}.inventory-csv-preview p{margin:5px 0;font-size:11px}
