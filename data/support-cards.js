@@ -181,46 +181,85 @@ window.GAKUMAS_DATA.supportCards=[
   {
     "id": "support-009",
     "name": "デ、デートのお誘い！？",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "type": "ボーカル",
+    "plan": "センス",
+    "rarity": "SSR",
+    "acquisition": "恒常",
+    "source": "学マス徹底攻略 個別ページ／能力検索",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/de-detonoosasoi/",
+    "verifiedAt": "2027-01-01",
+    "abilities": [
+      "ボーカルパラメータボーナス+8.5%（無凸+6.5%）",
+      "活動支給・差し入れ選択時Vo+38（無凸+28・2回）",
+      "スキルカードサポート発生率+100%（無凸+66.1%）",
+      "Vo SPレッスン終了時Vo+17（無凸+13）",
+      "集中効果のスキルカード8枚以上でスキルカード獲得時Vo+22（無凸+16・4回）",
+      "イベントによるパラメータ上昇+100%（無凸+50%）"
+    ],
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/de-detonoosasoi/"
   },
   {
     "id": "support-010",
     "name": "これがあのかぼちゃ……",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "type": "ビジュアル",
+    "plan": "ロジック",
+    "rarity": "SSR",
+    "acquisition": "グラビア限定",
+    "source": "学マス徹底攻略 個別ページ／能力検索",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/koregaanokabocha/",
+    "verifiedAt": "2027-01-01",
+    "pItem": "花海ファームランタン",
+    "pItemEffect": "やる気効果のスキルカード強化時、Vi900以上でPポイント+40・Vi+30（2回）",
+    "abilities": [
+      "初期Vi+65（無凸+52）",
+      "Vi SPレッスン発生率+28%（無凸+21%）",
+      "スキルカードサポート発生率+100%（無凸+66.1%）",
+      "Vi SPレッスン終了時Vi+17（無凸+13）",
+      "スキルカードカスタマイズ時Vi+24（無凸+17・3回）",
+      "イベントによるパラメータ上昇+100%（無凸+50%）"
+    ],
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/koregaanokabocha/"
   },
   {
     "id": "support-011",
     "name": "小悪魔になっちゃえ♪",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "type": "ビジュアル",
+    "plan": "センス",
+    "rarity": "SSR",
+    "acquisition": "グラビア限定",
+    "source": "学マス徹底攻略 個別ページ／能力検索",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/koakumaninatchae/",
+    "verifiedAt": "2027-01-01",
+    "skillCard": "なりきりデビル",
+    "abilities": [
+      "初期Vi+65",
+      "Vi SPレッスン発生率+28%",
+      "スキルカードサポート発生率+100%",
+      "Vi SPレッスン終了時Vi+17",
+      "好調効果のスキルカード8枚以上でスキルカード獲得時Vi+22（4回）",
+      "イベントによるパラメータ上昇+100%"
+    ],
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/koakumaninatchae/"
   },
   {
     "id": "support-012",
     "name": "わたしに、まかせて",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
+    "type": "ボーカル",
+    "plan": "アノマリー",
+    "rarity": "SSR",
     "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "source": "学マス徹底攻略 個別ページ／能力検索",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?card=2023",
+    "verifiedAt": "2027-01-01",
+    "abilities": [
+      "Voパラメータボーナス+8.5%",
+      "全力効果のスキルカード8枚以上でスキルカード獲得時Vo+22（4回）",
+      "スキルカードサポート発生率+100%",
+      "Vo SPレッスン終了時Vo+17",
+      "相談でスキルカード交換後Vo+21（5回）",
+      "イベントによるパラメータ上昇+100%"
+    ],
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?card=2023"
   },
   {
     "id": "support-013",
@@ -247,13 +286,24 @@ window.GAKUMAS_DATA.supportCards=[
   {
     "id": "support-014",
     "name": "イクラ～♪　ウニ～♪",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "type": "ビジュアル",
+    "plan": "ロジック",
+    "rarity": "SSR",
+    "acquisition": "配布",
+    "source": "学マス徹底攻略 個別ページ／能力検索",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/ikura-uni/",
+    "verifiedAt": "2027-01-01",
+    "pItem": "たらふくすし放題♪",
+    "pItemEffect": "試験・オーディション開始時、Vi700以上で体力回復6（4回）",
+    "abilities": [
+      "初期Vi+65",
+      "Vi SPレッスン発生率+21%",
+      "スキルカードサポート発生率+100%",
+      "Pアイテム獲得時Vi+11（6回）",
+      "好印象効果のスキルカード獲得時Vi+3",
+      "イベントによるパラメータ上昇+100%"
+    ],
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/ikura-uni/"
   },
   {
     "id": "support-015",
