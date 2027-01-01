@@ -75,3 +75,7 @@
 .inventory-item-row [data-item-edit]{color:#d8c8ff}.inventory-item-row [data-item-edit]:focus-visible{outline:2px solid #c49bff;outline-offset:2px}
 
 .inventory-search{margin:4px 0 10px}.inventory-item-row[hidden]{display:none!important}
+
+
+/* Inventory search feedback and one-tap reset */
+.inventory-search-tools{display:flex;align-items:center;gap:8px;margin:4px 0 2px}.inventory-search-tools .inventory-search{flex:1;min-width:0;margin:0}.inventory-clear{flex:0 0 auto;white-space:nowrap;padding:11px 12px}.inventory-search-status{min-height:14px;margin:2px 2px 8px;color:var(--muted);font-size:9px}.inventory-clear:focus-visible{outline:2px solid #c49bff;outline-offset:2px}
