@@ -792,15 +792,22 @@ window.GAKUMAS_DATA.idols=[
     "name": "花海佑芽",
     "kana": "",
     "pIdol": "真っ白いページと水彩の主人公",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "effect": "未確認",
+    "plan": "ロジック",
+    "rarity": "SSR",
+    "effect": "やる気",
     "color": "#f2a17f",
     "dark": "#714b3d",
     "initial": "花",
     "source": "学マス徹底攻略 Pアイドル一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "acquisition": "恒常",
+    "skillCards": [
+      "あたしがいるよ"
+    ],
+    "skillCard": "あたしがいるよ",
+    "pItem": "夢を創るステッキ",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/masshiroipejitosuisainoshujinkou-hanamiume/"
   },
   {
     "id": "sumika-39",

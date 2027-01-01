@@ -834,6 +834,31 @@ window.GAKUMAS_DATA.idealDecks={
       "confidence": "source-listed",
       "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=1984.2142.1960.2049.1993.2042&idol=2961",
       "note": "攻略ページ掲載の理想編成。"
+    },
+    {
+      "id": "ideal-ume-masshiro-page-hif",
+      "idolId": "ume-38",
+      "idolName": "〖真っ白いページと水彩の主人公〗花海佑芽",
+      "scenario": "H.I.F",
+      "cards": [
+        "support-051",
+        "support-013",
+        "support-026",
+        "support-042",
+        "support-086",
+        "support-054"
+      ],
+      "cardNames": [
+        "おっと、危ないよ",
+        "もうすぐ本番ですね",
+        "上かッ！！",
+        "やっと見つけたぞ！",
+        "そろそろ焼けたかな？",
+        "いつまでも続けばいいのに"
+      ],
+      "confidence": "source-listed",
+      "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=2005.2142.2094.2039.1886.1993&idol=2895",
+      "sourceNote": "花海佑芽の評価ページ内「おすすめサポカ編成（HIF）」を参照。"
     }
   ]
 };
