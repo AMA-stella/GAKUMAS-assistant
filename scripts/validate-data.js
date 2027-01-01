@@ -224,7 +224,7 @@ assert.equal(importedHistory.history[1].rankScore,6);
 assert.throws(()=>buildHistoryCsvImportDraft([["記録ID","日付","アイドル名","Pアイドル名・衣装","シナリオ","Vo","Da","Vi","最終スコア","評価ランク","お気に入り","メモ"],["x","2027-02-30","咲季","","初","0","0","0","0","","いいえ",""]],[]),/日付が不正/);
 assert.throws(()=>buildHistoryCsvImportDraft([["記録ID","日付","アイドル名","Pアイドル名・衣装","シナリオ","Vo","Da","Vi","最終スコア","評価ランク","お気に入り","メモ"],["x","2027-01-01","咲季","","初","-1","0","0","0","","いいえ",""]],[]),/Voは0以上/);
 assert.throws(()=>buildHistoryCsvImportDraft([["記録ID","日付","アイドル名","Pアイドル名・衣装","シナリオ","Vo","Da","Vi","最終スコア","評価ランク","お気に入り","メモ"],["x","2027-01-01","咲季","","初","0","0","0","0","","いいえ",""],["x","2027-01-02","手毬","","初","0","0","0","0","","いいえ",""]],[]),/記録IDが重複/);
-const importLive={history:[{id:"old"}],plv:10};let importSaved="";
+const commitHistoryStart=appSource.indexOf("function commitHistoryCsvImport(");\nconst commitHistoryEnd=appSource.indexOf("\nfunction history()",commitHistoryStart);\nassert.ok(commitHistoryStart>=0&&commitHistoryEnd>commitHistoryStart,"history CSV commit helper must exist");\nconst commitHistoryCsvImport=vm.runInNewContext(appSource.slice(commitHistoryStart,commitHistoryEnd)+"\ncommitHistoryCsvImport",{});\nconst importLive={history:[{id:"old"}],plv:10};let importSaved="";
 const importStorage={setItem(k,v){importSaved=v}};
 const importDraft={history:[{id:"new"}],added:1,updated:0};
 commitHistoryCsvImport(importDraft,importLive,importStorage,"key");
