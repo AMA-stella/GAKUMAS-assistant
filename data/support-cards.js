@@ -4426,35 +4426,64 @@ window.GAKUMAS_DATA.supportCards=[
   {
     "id": "support-208",
     "name": "いつか、きっとはなひらく",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "type": "ボーカル",
+    "plan": "フリー",
+    "rarity": "SR",
+    "acquisition": "恒常",
+    "source": "学マス徹底攻略",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/itsuka-kittohanahiraku/",
+    "verifiedAt": "2027-01-01",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/itsuka-kittohanahiraku/",
+    "skillCard": "もう少しだけ",
+    "skillCardEffect": "強化後：消費-2、元気+6、好印象+3、次のターンにスキルカードを引く（レッスン中1回）",
+    "abilities": [
+      "ボーカルパラメータボーナス+6.4%",
+      "初期Pポイント+30",
+      "スキルカードサポート発生率+100%",
+      "ボーカルSPレッスン終了時、ボーカル上昇+13",
+      "ボーカルレッスン終了時、ボーカル上昇+4",
+      "イベントによるパラメータ上昇+100%"
+    ]
   },
   {
     "id": "support-209",
     "name": "念入りにストレッチ",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "type": "ビジュアル",
+    "plan": "フリー",
+    "rarity": "SR",
+    "acquisition": "恒常",
+    "source": "学マス徹底攻略",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/neniristretch/",
+    "verifiedAt": "2027-01-01",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/neniristretch/",
+    "abilities": [
+      "ビジュアルパラメータボーナス+6.4%",
+      "初期Pポイント+30",
+      "スキルカードサポート発生率+100%",
+      "ビジュアルSPレッスン終了時、ビジュアル上昇+13",
+      "ビジュアルレッスン終了時、ビジュアル上昇+4",
+      "イベントによるパラメータ上昇+100%"
+    ]
   },
   {
     "id": "support-210",
     "name": "全力、その後",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "type": "ボーカル",
+    "plan": "フリー",
+    "rarity": "SR",
+    "acquisition": "恒常",
+    "source": "学マス徹底攻略",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/zenryoku-sonogo/",
+    "verifiedAt": "2027-01-01",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/zenryoku-sonogo/",
+    "abilities": [
+      "ボーカルパラメータボーナス+6.4%",
+      "初期Pポイント+30",
+      "スキルカードサポート発生率+100%",
+      "ボーカルSPレッスン終了時、ボーカル上昇+13",
+      "ボーカルレッスン終了時、ボーカル上昇+4",
+      "イベントによるパラメータ上昇+100%"
+    ]
   },
   {
     "id": "support-211",
