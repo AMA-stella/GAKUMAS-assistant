@@ -25,22 +25,15 @@ window.GAKUMAS_DATA.idols=[
     "name": "有村麻央",
     "kana": "",
     "pIdol": "ガラクタロード",
-    "plan": "アノマリー",
-    "rarity": "SSR",
-    "effect": "強気",
+    "plan": "未確認",
+    "rarity": "未確認",
+    "effect": "未確認",
     "color": "#b7a5ef",
     "dark": "#4e416f",
     "initial": "有",
     "source": "学マス徹底攻略 Pアイドル一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/",
-    "verifiedAt": "2027-01-01",
-    "acquisition": "ユニット限定",
-    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/anbaransu-arimuramao/",
-    "skillCards": [
-      "噛み合わないプライド"
-    ],
-    "skillCard": "噛み合わないプライド",
-    "pItem": "轟く名前"
+    "verifiedAt": "2027-01-01"
   },
   {
     "id": "ume-3",
@@ -152,30 +145,44 @@ window.GAKUMAS_DATA.idols=[
     "name": "有村麻央",
     "kana": "",
     "pIdol": "アンバランス",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "effect": "未確認",
+    "plan": "アノマリー",
+    "rarity": "SSR",
+    "effect": "強気",
     "color": "#b7a5ef",
     "dark": "#4e416f",
     "initial": "有",
     "source": "学マス徹底攻略 Pアイドル一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "acquisition": "ユニット限定",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/anbaransu-arimuramao/",
+    "skillCards": [
+      "噛み合わないプライド"
+    ],
+    "skillCard": "噛み合わないプライド",
+    "pItem": "轟く名前"
   },
   {
     "id": "tsubame-9",
     "name": "雨夜燕",
     "kana": "",
     "pIdol": "アンバランス",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "effect": "未確認",
+    "plan": "センス",
+    "rarity": "SSR",
+    "effect": "好調",
     "color": "#9daccb",
     "dark": "#39445d",
     "initial": "雨",
     "source": "学マス徹底攻略 Pアイドル一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "acquisition": "ユニット限定",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/anbaransu-amayatsubame/",
+    "skillCards": [
+      "嚙み合わない理屈"
+    ],
+    "skillCard": "嚙み合わない理屈",
+    "pItem": "乖離する美学"
   },
   {
     "id": "kanae-10",
@@ -250,22 +257,23 @@ window.GAKUMAS_DATA.idols=[
     "name": "雨夜燕",
     "kana": "",
     "pIdol": "ガラクタロード",
-    "plan": "センス",
+    "plan": "アノマリー",
     "rarity": "SSR",
-    "effect": "好調",
+    "effect": "強気",
     "color": "#9daccb",
     "dark": "#39445d",
     "initial": "雨",
     "source": "学マス徹底攻略 Pアイドル一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/",
     "verifiedAt": "2027-01-01",
-    "acquisition": "ユニット限定",
-    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/anbaransu-amayatsubame/",
+    "acquisition": "フェス限定",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/garakutarodo-amayatsubame/",
     "skillCards": [
-      "嚙み合わない理屈"
+      "結果としての今",
+      "ファンが望むこと"
     ],
-    "skillCard": "嚙み合わない理屈",
-    "pItem": "乖離する美学"
+    "skillCard": "結果としての今／ファンが望むこと",
+    "pItem": "ヒーローの輝き"
   },
   {
     "id": "sena-14",

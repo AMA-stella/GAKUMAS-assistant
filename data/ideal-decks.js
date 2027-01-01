@@ -183,7 +183,7 @@ window.GAKUMAS_DATA.idealDecks={
     },
     {
       "id": "ideal-mao-anbaransu",
-      "idolId": "mao-2",
+      "idolId": "mao-8",
       "idolName": "〖アンバランス〗有村麻央",
       "scenario": "未確認",
       "cards": [
@@ -208,7 +208,7 @@ window.GAKUMAS_DATA.idealDecks={
     },
     {
       "id": "ideal-tsubame-anbaransu-hif",
-      "idolId": "tsubame-13",
+      "idolId": "tsubame-9",
       "idolName": "〖アンバランス〗雨夜燕",
       "scenario": "H.I.F",
       "cards": [
@@ -304,6 +304,31 @@ window.GAKUMAS_DATA.idealDecks={
       ],
       "confidence": "source-listed",
       "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=1984.2142.1960.2049.1993.215&idol=4834",
+      "note": "攻略ページ掲載の理想編成。"
+    },
+    {
+      "id": "ideal-tsubame-garakutarodo-hif",
+      "idolId": "tsubame-13",
+      "idolName": "〖ガラクタロード〗雨夜燕",
+      "scenario": "H.I.F",
+      "cards": [
+        "support-056",
+        "support-013",
+        "support-064",
+        "support-039",
+        "support-054",
+        "support-202"
+      ],
+      "cardNames": [
+        "放っておけない気になる子",
+        "もうすぐ本番ですね",
+        "よくやったな、倉本。",
+        "なぜこんなところにッ！？",
+        "いつまでも続けばいいのに",
+        "ふわふわでワクワク"
+      ],
+      "confidence": "source-listed",
+      "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=1984.2142.1960.2049.1993.215&idol=4823",
       "note": "攻略ページ掲載の理想編成。"
     }
   ]
