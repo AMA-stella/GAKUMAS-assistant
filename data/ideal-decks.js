@@ -334,6 +334,56 @@ window.GAKUMAS_DATA.idealDecks={
       "confidence": "source-listed",
       "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=1984.2142.1960.2049.1993.215&idol=4823",
       "note": "攻略ページ掲載の理想編成。"
+    },
+    {
+      "id": "ideal-ume-agitato-hif",
+      "idolId": "ume-16",
+      "idolName": "〖Agitato〗花海佑芽",
+      "scenario": "H.I.F",
+      "cards": [
+        "support-056",
+        "support-013",
+        "support-064",
+        "support-039",
+        "support-054",
+        "support-202"
+      ],
+      "cardNames": [
+        "放っておけない気になる子",
+        "もうすぐ本番ですね",
+        "よくやったな、倉本。",
+        "なぜこんなところにッ！？",
+        "いつまでも続けばいいのに",
+        "ふわふわでワクワク"
+      ],
+      "confidence": "source-listed",
+      "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=1984.2142.1960.2049.1993.215&idol=3073",
+      "note": "攻略ページ掲載の理想編成。"
+    },
+    {
+      "id": "ideal-liliya-agitato-hif",
+      "idolId": "lilja-17",
+      "idolName": "〖Agitato〗葛城リーリヤ",
+      "scenario": "H.I.F",
+      "cards": [
+        "support-013",
+        "support-059",
+        "support-038",
+        "support-052",
+        "support-054",
+        "support-202"
+      ],
+      "cardNames": [
+        "もうすぐ本番ですね",
+        "いつも頑張ってるね。",
+        "自分と向き合う時間だ",
+        "おい、来てやったぞ！",
+        "いつまでも続けばいいのに",
+        "ふわふわでワクワク"
+      ],
+      "confidence": "source-listed",
+      "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=2142.1975.2052.2002.1993.215&idol=3066",
+      "note": "攻略ページ掲載の理想編成。"
     }
   ]
 };

@@ -310,30 +310,44 @@ window.GAKUMAS_DATA.idols=[
     "name": "花海佑芽",
     "kana": "",
     "pIdol": "Agitato",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "effect": "未確認",
+    "plan": "アノマリー",
+    "rarity": "SSR",
+    "effect": "全力",
     "color": "#f2a17f",
     "dark": "#714b3d",
     "initial": "花",
     "source": "学マス徹底攻略 Pアイドル一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "acquisition": "配布",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/agitato-hanamiume/",
+    "skillCards": [
+      "悪戯ハートジャック"
+    ],
+    "skillCard": "悪戯ハートジャック",
+    "pItem": "小悪魔の色気"
   },
   {
     "id": "lilja-17",
     "name": "葛城リーリヤ",
     "kana": "",
     "pIdol": "Agitato",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "effect": "未確認",
+    "plan": "センス",
+    "rarity": "SSR",
+    "effect": "好調",
     "color": "#c8c8ed",
     "dark": "#55516e",
     "initial": "葛",
     "source": "学マス徹底攻略 Pアイドル一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "acquisition": "グラビア限定",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/agitato-katsuragiririya/",
+    "skillCards": [
+      "無自覚チャーム"
+    ],
+    "skillCard": "無自覚チャーム",
+    "pItem": "天性の才能"
   },
   {
     "id": "hiro-18",
