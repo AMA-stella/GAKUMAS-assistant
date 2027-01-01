@@ -28,3 +28,9 @@
 .character-avatar-button[aria-pressed="true"] .character-avatar{border-color:#ffb5d5;box-shadow:0 0 0 3px #ffb5d52c,0 0 15px #ffb5d566}
 .character-avatar-button[aria-pressed="true"] .character-avatar-name{color:#ffd0e4;font-weight:800}
 @media(min-width:600px){.character-avatar-grid{grid-template-columns:repeat(5,minmax(0,1fr))}.character-avatar{width:76px}}
+
+/* Selection affordance and resilient official avatar rendering */
+.character-avatar{position:relative}
+.character-avatar-button[aria-pressed="true"] .character-avatar::after{content:"✓";position:absolute;right:0;bottom:0;display:grid;place-items:center;width:19px;height:19px;border:2px solid #28233a;border-radius:50%;background:#ffacd0;color:#39243a;font-size:12px;font-weight:900;line-height:1}
+.character-avatar-button:focus-visible{outline:2px solid #ffb5d5;outline-offset:3px}
+.character-avatar-button[aria-pressed="true"]{transform:translateY(-2px)}
