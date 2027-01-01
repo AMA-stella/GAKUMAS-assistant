@@ -545,15 +545,22 @@ window.GAKUMAS_DATA.idols=[
     "name": "雨夜燕",
     "kana": "",
     "pIdol": "クライアイ",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "effect": "未確認",
+    "plan": "アノマリー",
+    "rarity": "SSR",
+    "effect": "全力",
     "color": "#9daccb",
     "dark": "#39445d",
     "initial": "雨",
     "source": "学マス徹底攻略 Pアイドル一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "acquisition": "恒常",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/kuraiai-amayatsubame/",
+    "skillCards": [
+      "星を散らせ"
+    ],
+    "skillCard": "星を散らせ",
+    "pItem": "火花散るナイトキラー"
   },
   {
     "id": "saki-27",
