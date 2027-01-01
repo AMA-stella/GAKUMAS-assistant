@@ -161,6 +161,27 @@ assert.throws(() => buildInventoryImportDraft([{ kind: "不明", name: "bad" }],
 const capped = buildInventoryImportDraft([{ kind: "Pドリンク", name: "上限", count: 10 }], { cards: [], skillInventory: [], drinkInventory: [{ id: "cap", name: "上限", count: 995 }] }, [], () => "cap-new");
 assert.equal(capped.drinkInventory[0].count, 999, "drink inventory count must remain capped at 999");
 
+const previewStart=appSource.indexOf("const showCsvPreview=");
+const previewEnd=appSource.indexOf("\nif(importInventoryCsv",previewStart);
+assert.ok(previewStart>=0&&previewEnd>previewStart,"CSV preview mapper must exist");
+const showCsvPreview=vm.runInNewContext(appSource.slice(previewStart,previewEnd)+"\nshowCsvPreview",{});
+const roundTripState={cards:[{catalogId:"round-card",name:"テストサポカ",owned:false,dupe:3,level:80,performanceByProgress:{"3-80":{sp:{Da:15},support:4}}}],skillInventory:[{name:'スキル,"特別"\n二行',count:7,category:"好調",note:'メモ,"詳細"\n二行目'}],drinkInventory:[{name:"元気ドリンク",count:4,note:"持ち込み用"}]};
+const roundTripCatalog=[{id:"round-card",rarity:"SSR",type:"Da",plan:"センス",acquisition:"恒常"}];
+const roundTripRows=csvContext.buildInventoryCsvRows(roundTripState,roundTripCatalog);
+const roundTripText=csvContext.serializeInventoryCsv(roundTripRows);
+const roundTripParsed=showCsvPreview(parseInventoryCsv(roundTripText));
+const roundTripDraft=buildInventoryImportDraft(roundTripParsed,{cards:[],skillInventory:[],drinkInventory:[]},roundTripCatalog,(()=>{let n=0;return()=>"round-"+(++n)})());
+assert.equal(roundTripDraft.added,3,"CSV export/import round-trip must restore all inventory types");
+assert.equal(roundTripDraft.cards[0].owned,false,"support-card ownership must survive round-trip");
+assert.equal(roundTripDraft.cards[0].dupe,3);
+assert.equal(roundTripDraft.cards[0].level,80);
+assert.deepEqual(JSON.parse(JSON.stringify(roundTripDraft.cards[0].performanceByProgress)),{"3-80":{sp:{Da:15},support:4}},"support-card performance data must survive round-trip");
+assert.equal(roundTripDraft.skillInventory[0].name,'スキル,"特別"\n二行',"skill-card names with quotes and newlines must survive round-trip");
+assert.equal(roundTripDraft.skillInventory[0].category,"好調");
+assert.equal(roundTripDraft.skillInventory[0].note,'メモ,"詳細"\n二行目',"notes with quotes and newlines must survive round-trip");
+assert.equal(roundTripDraft.skillInventory[0].count,7);
+assert.equal(roundTripDraft.drinkInventory[0].name,"元気ドリンク");
+assert.equal(roundTripDraft.drinkInventory[0].count,4);
 const html = fs.readFileSync("index.html", "utf8");
 const appIndex = html.indexOf('src="./app.js"');
 assert.ok(appIndex > -1, "app.js must be loaded");
