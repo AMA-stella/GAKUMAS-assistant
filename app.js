@@ -63,7 +63,21 @@ const renderIdealSearchFailure=(idol,message)=>{
   ["編成例・代用カードも含めて検索","https://www.google.com/search?q="+encodeURIComponent(general+" おすすめ 編成 代用")]
  ];
  idealSearchResult.innerHTML='<p><strong>アプリ内で最新の理想編成を取得できませんでした。</strong></p><p>'+safe(message)+'</p><p>外部サイトのCORS制限などで自動取得できない場合があります。以下の検索先から最新の編成と更新日を確認してください。検索結果は公式情報ではなく攻略情報を含みます。</p><div class="ideal-fallback-links">'+links.map(([label,url])=>'<a class="action-button" href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+' ↗</a>').join("")+'</div>'+(idol?.detailUrl?'<p><a href="'+safe(idol.detailUrl)+'" target="_blank" rel="noopener noreferrer">登録済みPアイドル攻略ページを直接開く ↗</a></p>':"");
-};const renderStoredIdealDeck=(idol,message)=>{const stored=window.GAKUMAS_DATA?.idealDecks?.decks?.find(d=>d.idolId===idol?.id);if(!stored)return false;const names=(stored.cardNames||((stored.cards||[]).map(id=>cards.find(c=>c.id===id)?.name||""))).filter(Boolean).slice(0,6);let out='<p><strong>'+safe(idol.pIdol||"")+' '+safe(idol.name)+' の登録済み理想編成を表示しています。</strong></p><p>最新ページを直接取得できなかったため、保存済みの編成を表示しています。'+(message?'（'+safe(message)+'）':"")+'</p>';if(stored.scenario)out+='<p>シナリオ：'+safe(stored.scenario)+'</p>';if(names.length)out+='<ol>'+names.map(n=>{const c=cards.find(x=>x.name===n);return '<li>'+safe(n)+(c?(ownedIds.has(c.id)?' <span class="owned-tag">所持</span>':' <span class="missing-tag">未所持</span>'):"")+'</li>'}).join("")+'</ol>';out+='<a href="'+safe(stored.sourceUrl||idealSearchUrl(idol))+'" target="_blank" rel="noopener">保存済み編成の出典ページを開く ↗</a>';idealSearchResult.innerHTML=out;return true;};
+};
+const renderIdealApplyButton=(names)=>names?.length?'<button type="button" class="action-button" data-apply-ideal-deck="1">一致したカードを編成欄に反映</button><small class="analytics-note">カード名がアプリ内データと完全一致したものだけ反映します。未一致・重複は除外し、保存は行いません。</small>':"";
+const applyIdealDeckToForm=(names)=>{
+ const matched=[],missing=[],seen=new Set();
+ (names||[]).forEach(name=>{const card=cards.find(c=>c.name===name);if(!card){missing.push(name);return}if(seen.has(card.id))return;seen.add(card.id);matched.push(card)});
+ const slots=[...root.querySelectorAll(".deck-card-select")];
+ const selected=slots.map(s=>s.value).filter(Boolean);
+ const unique=matched.filter(c=>!selected.includes(c.id));
+ let cursor=0;
+ slots.forEach(sel=>{if(sel.value)return;while(cursor<unique.length){const card=unique[cursor++];if([...slots].some(other=>other!==sel&&other.value===card.id))continue;if([...sel.options].some(o=>o.value===card.id)){sel.value=card.id;sel.dispatchEvent(new Event("change",{bubbles:true}));break}}});
+ const applied=slots.filter(s=>s.value&&matched.some(c=>c.id===s.value)).length;
+ notify(applied+"枚を編成欄に反映しました。内容を確認してから保存してください"+(missing.length?"（データ未登録："+missing.length+"件）":""));
+};
+idealSearchResult.addEventListener("click",e=>{const button=e.target.closest("[data-apply-ideal-deck]");if(!button)return;const names=JSON.parse(button.dataset.cardNames||"[]");applyIdealDeckToForm(names)});
+const renderStoredIdealDeck=(idol,message)=>{const stored=window.GAKUMAS_DATA?.idealDecks?.decks?.find(d=>d.idolId===idol?.id);if(!stored)return false;const names=(stored.cardNames||((stored.cards||[]).map(id=>cards.find(c=>c.id===id)?.name||""))).filter(Boolean).slice(0,6);let out='<p><strong>'+safe(idol.pIdol||"")+' '+safe(idol.name)+' の登録済み理想編成を表示しています。</strong></p><p>最新ページを直接取得できなかったため、保存済みの編成を表示しています。'+(message?'（'+safe(message)+'）':"")+'</p>';if(stored.scenario)out+='<p>シナリオ：'+safe(stored.scenario)+'</p>';if(names.length)out+='<ol>'+names.map(n=>{const c=cards.find(x=>x.name===n);return '<li>'+safe(n)+(c?(ownedIds.has(c.id)?' <span class="owned-tag">所持</span>':' <span class="missing-tag">未所持</span>'):"")+'</li>'}).join("")+'</ol>';out+=renderIdealApplyButton(names).replace('data-apply-ideal-deck="1"','data-apply-ideal-deck="1" data-card-names="'+safe(JSON.stringify(names))+'');out+='<a href="'+safe(stored.sourceUrl||idealSearchUrl(idol))+'" target="_blank" rel="noopener">保存済み編成の出典ページを開く ↗</a>';idealSearchResult.innerHTML=out;return true;};
 const runIdealSearch=async()=>{
  const idol=idols.find(x=>x.id===idolSelect.value);
  if(!idol){notify("先にPアイドルを選択してください");return}
@@ -91,6 +105,7 @@ const runIdealSearch=async()=>{
   let out='<p><strong>'+safe(idol.pIdol||"")+' '+safe(idol.name)+' の理想編成が見つかりました。</strong></p>';
   if(cardNames.length)out+='<ol>'+cardNames.map(n=>{const c=cards.find(x=>x.name===n);return '<li>'+safe(n)+(ownedIds.has(c.id)?' <span class="owned-tag">所持</span>':' <span class="missing-tag">未所持</span>')+'</li>'}).join("")+'</ol>';
   else out+='<p>編成リンクは見つかりましたが、カード名の自動照合はできませんでした。</p>';
+  out+=renderIdealApplyButton(cardNames).replace('data-apply-ideal-deck="1"','data-apply-ideal-deck="1" data-card-names="'+safe(JSON.stringify(cardNames))+'');
   out+='<a href="'+safe(deckLink.href)+'" target="_blank" rel="noopener">この理想編成を攻略サイトのシミュレーターで開く ↗</a>';
   idealSearchResult.innerHTML=out;
  }catch(err){
