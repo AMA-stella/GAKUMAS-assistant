@@ -94,3 +94,6 @@
 
 /* CSV inventory import/export controls */
 .inventory-csv-actions{display:flex;flex-wrap:wrap;gap:7px;align-items:center}.inventory-csv-actions .action-button,.inventory-csv-actions .primary-button{font-size:10px;padding:9px 11px}.inventory-csv-preview{margin:10px 0;line-height:1.7}.inventory-csv-preview p{margin:5px 0;font-size:11px}
+
+/* P-idol search refinements */
+.idol-filter-actions{align-items:center;justify-content:space-between;gap:8px}.idol-filter-actions .analytics-note{flex:1;min-width:150px}.idol-filter-actions .action-button{white-space:nowrap}
