@@ -545,22 +545,15 @@ window.GAKUMAS_DATA.idols=[
     "name": "雨夜燕",
     "kana": "",
     "pIdol": "クライアイ",
-    "plan": "アノマリー",
-    "rarity": "SSR",
-    "effect": "全力",
+    "plan": "未確認",
+    "rarity": "未確認",
+    "effect": "未確認",
     "color": "#9daccb",
     "dark": "#39445d",
     "initial": "雨",
     "source": "学マス徹底攻略 Pアイドル一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/",
-    "verifiedAt": "2027-01-01",
-    "acquisition": "恒常",
-    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/kuraiai-amayatsubame/",
-    "skillCards": [
-      "星を散らせ"
-    ],
-    "skillCard": "星を散らせ",
-    "pItem": "火花散るナイトキラー"
+    "verifiedAt": "2027-01-01"
   },
   {
     "id": "saki-27",
@@ -726,15 +719,23 @@ window.GAKUMAS_DATA.idols=[
     "name": "月村手毬",
     "kana": "",
     "pIdol": "ガラクタロード",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "effect": "未確認",
+    "plan": "ロジック",
+    "rarity": "SSR",
+    "effect": "やる気",
     "color": "#a7c9f4",
     "dark": "#354e77",
     "initial": "月",
     "source": "学マス徹底攻略 Pアイドル一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "acquisition": "フェス限定",
+    "skillCards": [
+      "クールすぎるアイドル",
+      "燃え盛る青い炎"
+    ],
+    "skillCard": "クールすぎるアイドル／燃え盛る青い炎",
+    "pItem": "太陽を超える輝き",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/garakutarodo-tsukimuratemari/"
   },
   {
     "id": "misuzu-37",

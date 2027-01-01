@@ -686,29 +686,29 @@ window.GAKUMAS_DATA.idealDecks={
       "note": "攻略ページ掲載の理想編成。"
     },
     {
-      "id": "ideal-tsubame-kuraiai",
-      "idolId": "tsubame-26",
-      "idolName": "〖クライアイ〗雨夜燕",
-      "scenario": "H.I.F本戦",
+      "id": "ideal-temari-garakutarodo-hif",
+      "idolId": "temari-36",
+      "idolName": "〖ガラクタロード〗月村手毬",
+      "scenario": "H.I.F",
       "cards": [
+        "support-051",
         "support-013",
-        "support-056",
-        "support-012",
-        "support-064",
-        "support-039",
+        "support-026",
+        "support-042",
+        "support-086",
         "support-054"
       ],
       "cardNames": [
+        "おっと、危ないよ",
         "もうすぐ本番ですね",
-        "放っておけない気になる子",
-        "わたしに、まかせて",
-        "よくやったな、倉本。",
-        "なぜこんなところにッ！？",
+        "上かッ！！",
+        "やっと見つけたぞ！",
+        "そろそろ焼けたかな？",
         "いつまでも続けばいいのに"
       ],
       "confidence": "source-listed",
-      "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=2142.1984.61.1960.2049.1993&idol=2991",
-      "note": "攻略ページ掲載の理想編成。H.I.F本戦専用Pアイドルアビリティあり。"
+      "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=2005.2142.2094.2039.1886.1993&idol=2909",
+      "sourceNote": "月村手毬の評価ページ内「おすすめサポカ編成（HIF）」を参照。"
     }
   ]
 };
