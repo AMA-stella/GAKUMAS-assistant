@@ -29,7 +29,9 @@ window.GAKUMAS_DATA.idealDecks={
         "ふわふわでワクワク"
       ],
       "confidence": "source-listed",
-      "note": "攻略ページ掲載の理想編成。カード性能・ゲーム内効果の完全な再計算は行わない。"
+      "note": "攻略ページ掲載の理想編成。カード性能・ゲーム内効果の完全な再計算は行わない。",
+      "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/garakutarodo-hanamiume/",
+      "sourceNote": "花海佑芽の評価ページ内「おすすめ編成（HIF）」を参照。"
     },
     {
       "id": "ideal-source-2",
