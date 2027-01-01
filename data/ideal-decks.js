@@ -809,6 +809,31 @@ window.GAKUMAS_DATA.idealDecks={
       "confidence": "source-listed",
       "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=2142.1975.1857.2002.1993.215&idol=2968",
       "note": "攻略ページ掲載の理想編成。"
+    },
+    {
+      "id": "ideal-kotone-gomyway-hif",
+      "idolId": "kotone-30",
+      "idolName": "〖GO MY WAY!!〗藤田ことね",
+      "scenario": "H.I.F",
+      "cards": [
+        "support-056",
+        "support-013",
+        "support-064",
+        "support-039",
+        "support-054",
+        "support-041"
+      ],
+      "cardNames": [
+        "放っておけない気になる子",
+        "もうすぐ本番ですね",
+        "よくやったな、倉本。",
+        "なぜこんなところにッ！？",
+        "いつまでも続けばいいのに",
+        "メリクリ、おねーちゃん♪"
+      ],
+      "confidence": "source-listed",
+      "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=1984.2142.1960.2049.1993.2042&idol=2961",
+      "note": "攻略ページ掲載の理想編成。"
     }
   ]
 };

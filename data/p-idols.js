@@ -627,15 +627,22 @@ window.GAKUMAS_DATA.idols=[
     "name": "藤田ことね",
     "kana": "",
     "pIdol": "GO MY WAY!!",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "effect": "未確認",
+    "plan": "アノマリー",
+    "rarity": "SSR",
+    "effect": "全力",
     "color": "#f2cf83",
     "dark": "#765332",
     "initial": "藤",
     "source": "学マス徹底攻略 Pアイドル一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "acquisition": "ライブツアー限定",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/go-my-way-fujitakotone/",
+    "skillCards": [
+      "弱気じゃいられない！"
+    ],
+    "skillCard": "弱気じゃいられない！",
+    "pItem": "あこがれチャージャー"
   },
   {
     "id": "rinami-31",
