@@ -616,15 +616,23 @@ window.GAKUMAS_DATA.idols=[
     "name": "葛城リーリヤ",
     "kana": "",
     "pIdol": "ガラクタロード",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "effect": "未確認",
+    "plan": "ロジック",
+    "rarity": "SSR",
+    "effect": "やる気",
     "color": "#c8c8ed",
     "dark": "#55516e",
     "initial": "葛",
     "source": "学マス徹底攻略 Pアイドル一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "acquisition": "フェス限定",
+    "skillCards": [
+      "わたしを支える言葉",
+      "理想に手が届く日まで"
+    ],
+    "skillCard": "わたしを支える言葉／理想に手が届く日まで",
+    "pItem": "強い意志の輝き",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/garakutarodo-katsuragiririya/"
   },
   {
     "id": "hiro-34",

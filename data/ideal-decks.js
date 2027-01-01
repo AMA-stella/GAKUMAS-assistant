@@ -484,6 +484,31 @@ window.GAKUMAS_DATA.idealDecks={
       "confidence": "source-listed",
       "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=1984.61.2142.2049.1960.1993&idol=3059",
       "note": "攻略ページ掲載の理想編成。"
+    },
+    {
+      "id": "ideal-liliya-garakutarodo-hif",
+      "idolId": "lilja-33",
+      "idolName": "〖ガラクタロード〗葛城リーリヤ",
+      "scenario": "H.I.F",
+      "cards": [
+        "support-029",
+        "support-013",
+        "support-026",
+        "support-096",
+        "support-086",
+        "support-054"
+      ],
+      "cardNames": [
+        "進化したお弁当、気になる",
+        "もうすぐ本番ですね",
+        "上かッ！！",
+        "夏を満喫するわよ！",
+        "そろそろ焼けたかな？",
+        "いつまでも続けばいいのに"
+      ],
+      "confidence": "source-listed",
+      "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=2085.2142.2094.1854.1886.1993&idol=2938",
+      "sourceNote": "葛城リーリヤの評価ページ内「おすすめサポカ編成（HIF）」を参照。"
     }
   ]
 };
