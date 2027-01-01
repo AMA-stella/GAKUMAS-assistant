@@ -93,6 +93,26 @@ assert.equal(workingState.plv,20,"successful restore applies settings");
 assert.equal(workingState.history[0].id,"new","successful restore applies history");
 assert.equal(JSON.parse(saved).plv,20,"successful restore persists before returning");
 
+
+const csvHelpersStart=appSource.indexOf("function buildInventoryCsvRows(");
+const csvHelpersEnd=appSource.indexOf("\nconst exportInventoryCsv=",csvHelpersStart);
+assert.ok(csvHelpersStart>=0&&csvHelpersEnd>csvHelpersStart,"CSV export helpers must exist");
+const csvContext={};
+vm.runInNewContext(appSource.slice(csvHelpersStart,csvHelpersEnd),csvContext);
+const csvState={cards:[{name:"=1+1",catalogId:"c1",owned:true,dupe:2,level:50,performanceByProgress:{"2-50":{sp:{Vo:12}}}}],skillInventory:[{name:'スキル,"特別"\n二行',count:3,category:"好調",note:"メモ,改行\nあり"}],drinkInventory:[{name:"@SUM(A1:A2)",count:2,note:"=cmd"}]};
+const csvRows=csvContext.buildInventoryCsvRows(csvState,[{id:"c1",rarity:"SSR",type:"Vo",plan:"センス",acquisition:"恒常"}]);
+assert.equal(csvRows.length,4,"CSV must contain header and all inventory entries");
+assert.equal(csvRows[1][0],"サポートカード");
+assert.equal(csvRows[1][7],2);
+assert.equal(JSON.parse(csvRows[1][12])["2-50"].sp.Vo,12,"performance values must survive export row generation");
+const csvText=csvContext.serializeInventoryCsv(csvRows);
+assert.ok(csvText.startsWith("\uFEFF"),"CSV must include UTF-8 BOM");
+assert.ok(csvText.includes('"\'=1+1"'),"formula-leading values must be neutralized");
+assert.ok(csvText.includes('"\'@SUM(A1:A2)"'),"formula-leading @ values must be neutralized");
+assert.ok(csvText.includes('"スキル,""特別""\n二行"'),"quotes and embedded newlines must be escaped");
+assert.ok(csvText.includes('"メモ,改行\nあり"'),"commas and newlines must stay inside quoted cells");
+assert.ok(csvText.includes('"\'=cmd"'),"formula-leading note must be neutralized");
+
 new Function(appSource);
 const helperStart = appSource.indexOf("function buildInventoryImportDraft(");
 const helperEnd = appSource.indexOf("\nconst importInventoryCsv=", helperStart);
