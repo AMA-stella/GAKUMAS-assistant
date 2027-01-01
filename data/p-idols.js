@@ -280,15 +280,22 @@ window.GAKUMAS_DATA.idols=[
     "name": "十王星南",
     "kana": "",
     "pIdol": "Roar",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "effect": "未確認",
+    "plan": "センス",
+    "rarity": "SSR",
+    "effect": "集中",
     "color": "#e8c28a",
     "dark": "#69502d",
     "initial": "十",
     "source": "学マス徹底攻略 Pアイドル一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "acquisition": "恒常",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/roar-juuousena/",
+    "skillCards": [
+      "獲物はあなた"
+    ],
+    "skillCard": "獲物はあなた",
+    "pItem": "世界を魅了する姿"
   },
   {
     "id": "saki-15",
