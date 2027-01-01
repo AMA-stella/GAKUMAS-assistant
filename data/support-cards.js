@@ -1,6 +1,6 @@
 /* サポートカード名一覧。個別ページで照合した項目のみ記録。 */
 window.GAKUMAS_DATA=window.GAKUMAS_DATA||{};
-window.GAKUMAS_DATA.supportCards=[[
+window.GAKUMAS_DATA.supportCards=[
   {
     "id": "support-001",
     "name": "我々に不可能はないッ！",
@@ -2762,4 +2762,4 @@ window.GAKUMAS_DATA.supportCards=[[
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
     "verifiedAt": "2027-01-01"
   }
-]];
+];
