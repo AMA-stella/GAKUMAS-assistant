@@ -1384,13 +1384,22 @@ window.GAKUMAS_DATA.supportCards=[
   {
     "id": "support-065",
     "name": "ひとりごとです",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
+    "type": "ビジュアル",
+    "plan": "アノマリー",
+    "rarity": "SSR",
     "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "source": "学マス徹底攻略",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?card=1860",
+    "verifiedAt": "2027-01-01",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?card=1860",
+    "abilities": [
+      "初期ビジュアル上昇+65",
+      "ビジュアルSPレッスン終了時、ビジュアル上昇+17",
+      "スキルカードチェンジ時、ビジュアル上昇+21（プロデュース中3回）",
+      "スキルカードサポート発生率+100%",
+      "アクティブスキルカード削除時、ビジュアル上昇+22（プロデュース中3回）",
+      "イベントによるパラメータ上昇+100%"
+    ]
   },
   {
     "id": "support-066",
@@ -1483,13 +1492,22 @@ window.GAKUMAS_DATA.supportCards=[
   {
     "id": "support-070",
     "name": "相手にとって不足なしよ！",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
+    "type": "ビジュアル",
+    "plan": "アノマリー",
+    "rarity": "SSR",
     "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "source": "学マス徹底攻略",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?card=1860",
+    "verifiedAt": "2027-01-01",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?card=1860",
+    "abilities": [
+      "初期ビジュアル上昇+65",
+      "ビジュアルSPレッスン終了時、ビジュアル上昇+17",
+      "ビジュアルSPレッスン発生率+28%",
+      "スキルカードサポート発生率+100%",
+      "メンタルスキルカード削除時、ビジュアル上昇+22（プロデュース中3回）",
+      "イベントによるパラメータ上昇+100%"
+    ]
   },
   {
     "id": "support-071",
@@ -1558,13 +1576,24 @@ window.GAKUMAS_DATA.supportCards=[
   {
     "id": "support-074",
     "name": "あなたたちのことが好き",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "type": "ダンス",
+    "plan": "ロジック",
+    "rarity": "SSR",
+    "acquisition": "シーズン限定",
+    "source": "学マス徹底攻略",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/anatatachinokotogasuki/",
+    "verifiedAt": "2027-01-01",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/anatatachinokotogasuki/",
+    "pItem": "ゆうじょーのきろく",
+    "pItemEffect": "好印象効果のスキルカード獲得時、ダンスが700以上の場合、スキルカードを選択して強化（プロデュース中2回）",
+    "abilities": [
+      "初期ダンス上昇+65（無凸+52）",
+      "ダンスSPレッスン発生率+28%（無凸+21%）",
+      "スキルカードサポート発生率+100%（無凸+66.1%）",
+      "ダンスSPレッスン終了時、ダンス上昇+17（無凸+13）",
+      "メンタルスキルカード強化時、ダンス上昇+9（無凸+7）",
+      "イベントによるパラメータ上昇+100%（無凸+50%）"
+    ]
   },
   {
     "id": "support-075",
@@ -1657,13 +1686,24 @@ window.GAKUMAS_DATA.supportCards=[
   {
     "id": "support-079",
     "name": "もう一度、最初から！",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "type": "ボーカル",
+    "plan": "センス",
+    "rarity": "SSR",
+    "acquisition": "恒常",
+    "source": "学マス徹底攻略",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?card=5075",
+    "verifiedAt": "2027-01-01",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?card=5075",
+    "skillCard": "もう一度、最初から！",
+    "skillCardEffect": "強化後：消費-6、好印象+4、やる気+4、スキルカードを2枚引く（レッスン中1回）",
+    "abilities": [
+      "ボーカルパラメータボーナス+8.5%",
+      "ボーカルSPレッスン発生率+28%",
+      "スキルカードサポート発生率+100%",
+      "ボーカルSPレッスン終了時、ボーカル上昇+17",
+      "授業・営業終了時、ボーカル上昇+7",
+      "イベントによるパラメータ上昇+100%"
+    ]
   },
   {
     "id": "support-080",
@@ -2104,13 +2144,22 @@ window.GAKUMAS_DATA.supportCards=[
   {
     "id": "support-100",
     "name": "もうっ！　冷たいよ！",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
+    "type": "ダンス",
+    "plan": "ロジック",
+    "rarity": "SSR",
     "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "source": "学マス徹底攻略",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?card=1908",
+    "verifiedAt": "2027-01-01",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?card=1908",
+    "abilities": [
+      "初期ダンス上昇+65",
+      "ダンスSPレッスン発生率+28%",
+      "ダンスSPレッスン終了時、ダンス上昇+17",
+      "スキルカードサポート発生率+100%",
+      "試験・オーディション終了時、ダンス上昇+22（プロデュース中2回）",
+      "イベントによるパラメータ上昇+100%"
+    ]
   },
   {
     "id": "support-101",
@@ -2377,13 +2426,22 @@ window.GAKUMAS_DATA.supportCards=[
   {
     "id": "support-113",
     "name": "おいしい顔、いただき～！",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
+    "type": "ダンス",
+    "plan": "フリー",
+    "rarity": "SSR",
     "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "source": "学マス徹底攻略",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?card=1928",
+    "verifiedAt": "2027-01-01",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?card=1928",
+    "abilities": [
+      "初期ダンス上昇+65",
+      "ダンスSPレッスン発生率+28%",
+      "ダンスSPレッスン終了時、ダンス上昇+17",
+      "スキルカードサポート発生率+100%",
+      "スキルカード強化時、ダンス上昇+4",
+      "イベントによるパラメータ上昇+100%"
+    ]
   },
   {
     "id": "support-114",
@@ -2542,13 +2600,24 @@ window.GAKUMAS_DATA.supportCards=[
   {
     "id": "support-121",
     "name": "ほら、一緒に持と♪",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "type": "ダンス",
+    "plan": "フリー",
+    "rarity": "SSR",
+    "acquisition": "恒常",
+    "source": "学マス徹底攻略",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/hora-isshonimoto/",
+    "verifiedAt": "2027-01-01",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/hora-isshonimoto/",
+    "pItem": "夢にあふれた大荷物",
+    "pItemEffect": "ダンスレッスン・ダンスターンのみ、ターン開始時にスキルカード使用数追加+1（レッスン内1回）",
+    "abilities": [
+      "ダンスパラメータボーナス+8.5%（無凸+6.5%）",
+      "初期Pポイント+40（無凸+30）",
+      "スキルカードサポート発生率+100%（無凸+66.1%）",
+      "ダンスレッスン終了時、ダンス上昇+6（無凸+4）",
+      "アクティブスキルカード獲得時、ダンス上昇+3（無凸+2）",
+      "イベントによるパラメータ上昇+100%（無凸+50%）"
+    ]
   },
   {
     "id": "support-122",
@@ -2771,13 +2840,22 @@ window.GAKUMAS_DATA.supportCards=[
   {
     "id": "support-132",
     "name": "奇遇な必然",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "type": "ビジュアル",
+    "plan": "アノマリー",
+    "rarity": "SR",
+    "acquisition": "恒常",
+    "source": "学マス徹底攻略",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?card=1860",
+    "verifiedAt": "2027-01-01",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?card=1860",
+    "abilities": [
+      "初期ビジュアル上昇+49",
+      "ビジュアルSPレッスン終了時、ビジュアル上昇+13",
+      "ビジュアルSPレッスン発生率+21%",
+      "スキルカードサポート発生率+100%",
+      "スキルカード削除時、ビジュアル上昇+8",
+      "イベントによるパラメータ上昇+100%"
+    ]
   },
   {
     "id": "support-133",
@@ -4488,13 +4566,22 @@ window.GAKUMAS_DATA.supportCards=[
   {
     "id": "support-211",
     "name": "枝毛をくるり",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "type": "ビジュアル",
+    "plan": "フリー",
+    "rarity": "R",
+    "acquisition": "恒常",
+    "source": "学マス徹底攻略",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?a=%E5%88%9D%E6%9C%9FP%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88",
+    "verifiedAt": "2027-01-01",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?a=%E5%88%9D%E6%9C%9FP%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88",
+    "abilities": [
+      "初期Pポイント+20",
+      "初期ダンス上昇+33",
+      "スキルカードサポート発生率+100%",
+      "ダンスレッスン終了時、ダンス上昇+3",
+      "休む選択時、ダンス上昇+11",
+      "イベントによるパラメータ上昇+100%"
+    ]
   },
   {
     "id": "support-212",
@@ -4639,23 +4726,41 @@ window.GAKUMAS_DATA.supportCards=[
   {
     "id": "support-219",
     "name": "お姉ちゃん直伝メニュー",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "type": "ダンス",
+    "plan": "フリー",
+    "rarity": "R",
+    "acquisition": "恒常",
+    "source": "学マス徹底攻略",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?card=2094",
+    "verifiedAt": "2027-01-01",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?card=2094",
+    "abilities": [
+      "ダンスパラメータボーナス+4.3%",
+      "初期Pポイント+20",
+      "スキルカードサポート発生率+100%",
+      "ダンス通常レッスン終了時、ダンス上昇+9",
+      "授業・営業終了時、ダンス上昇+3",
+      "イベントによるパラメータ上昇+100%"
+    ]
   },
   {
     "id": "support-220",
     "name": "頼れる先輩お姉さん",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
-    "source": "学マス徹底攻略 サポートカード一覧",
-    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "type": "ビジュアル",
+    "plan": "フリー",
+    "rarity": "R",
+    "acquisition": "恒常",
+    "source": "学マス徹底攻略",
+    "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?card=1954",
+    "verifiedAt": "2027-01-01",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/ability-search/?card=1954",
+    "abilities": [
+      "ビジュアルパラメータボーナス+4.3%",
+      "初期Pポイント+20",
+      "スキルカードサポート発生率+100%",
+      "ビジュアル通常レッスン終了時、ビジュアル上昇+9",
+      "おでかけ終了時、ビジュアル上昇+7",
+      "イベントによるパラメータ上昇+100%"
+    ]
   }
 ];
