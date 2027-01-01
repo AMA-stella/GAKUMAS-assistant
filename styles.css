@@ -85,3 +85,6 @@
 
 /* Registered support-card collection filters */
 .registered-support-row[hidden]{display:none!important}
+
+/* Registered support-card edit control */
+.registered-support-row [data-editcard]{color:#d8c8ff}.registered-support-row [data-editcard]:focus-visible{outline:2px solid #c49bff;outline-offset:2px}
