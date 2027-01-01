@@ -108,7 +108,7 @@ window.GAKUMAS_DATA.idealDecks={
     },
     {
       "id": "ideal-misuzu-kaisourarabai-hif",
-      "idolId": "misuzu-11",
+      "idolId": "misuzu-5",
       "idolName": "〖海奏ララバイ〗秦谷美鈴",
       "scenario": "H.I.F",
       "cards": [
@@ -255,6 +255,31 @@ window.GAKUMAS_DATA.idealDecks={
       "confidence": "source-listed",
       "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=2027.1975.2145.2142.5480.5156&idol=5469",
       "note": "攻略ページ掲載の理想編成。育成シナリオは「初」。"
+    },
+    {
+      "id": "ideal-misuzu-garakutarodo-hif",
+      "idolId": "misuzu-11",
+      "idolName": "〖ガラクタロード〗秦谷美鈴",
+      "scenario": "H.I.F",
+      "cards": [
+        "support-051",
+        "support-046",
+        "support-026",
+        "support-042",
+        "support-086",
+        "support-054"
+      ],
+      "cardNames": [
+        "おっと、危ないよ",
+        "月村手毬、興味深いわね",
+        "上かッ！！",
+        "やっと見つけたぞ！",
+        "そろそろ焼けたかな？",
+        "いつまでも続けばいいのに"
+      ],
+      "confidence": "source-listed",
+      "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=2005.2023.2094.2039.1886.1993&idol=4862",
+      "note": "攻略ページ掲載の理想編成。カード性能・ゲーム内効果の完全な再計算は行わない。"
     }
   ]
 };
