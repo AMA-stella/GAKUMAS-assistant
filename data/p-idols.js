@@ -605,15 +605,22 @@ window.GAKUMAS_DATA.idols=[
     "name": "花海咲季",
     "kana": "",
     "pIdol": "GO MY WAY!!",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "effect": "未確認",
+    "plan": "センス",
+    "rarity": "SSR",
+    "effect": "好調",
     "color": "#f3a0c5",
     "dark": "#69405d",
     "initial": "花",
     "source": "学マス徹底攻略 Pアイドル一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-01",
+    "acquisition": "配布",
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/go-my-way-hanamisaki/",
+    "skillCards": [
+      "伝説への挑戦"
+    ],
+    "skillCard": "伝説への挑戦",
+    "pItem": "ふらいとライオン"
   },
   {
     "id": "kotone-30",
@@ -763,22 +770,15 @@ window.GAKUMAS_DATA.idols=[
     "name": "秦谷美鈴",
     "kana": "",
     "pIdol": "VEIL",
-    "plan": "アノマリー",
-    "rarity": "SSR",
-    "effect": "強気",
+    "plan": "未確認",
+    "rarity": "未確認",
+    "effect": "未確認",
     "color": "#a8c8a2",
     "dark": "#425c49",
     "initial": "秦",
     "source": "学マス徹底攻略 Pアイドル一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/",
-    "verifiedAt": "2027-01-01",
-    "acquisition": "恒常",
-    "skillCards": [
-      "教えてあげる"
-    ],
-    "skillCard": "教えてあげる",
-    "pItem": "夜空を従える花",
-    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/p-idol/veil-hatayamisuzu/"
+    "verifiedAt": "2027-01-01"
   },
   {
     "id": "ume-38",

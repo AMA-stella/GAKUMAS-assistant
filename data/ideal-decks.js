@@ -786,29 +786,29 @@ window.GAKUMAS_DATA.idealDecks={
       "note": "攻略ページ掲載の理想編成。"
     },
     {
-      "id": "ideal-misuzu-veil-hif",
-      "idolId": "misuzu-37",
-      "idolName": "〖VEIL〗秦谷美鈴",
+      "id": "ideal-saki-gomyway-hif",
+      "idolId": "saki-29",
+      "idolName": "〖GO MY WAY!!〗花海咲季",
       "scenario": "H.I.F",
       "cards": [
-        "support-056",
         "support-013",
-        "support-064",
-        "support-039",
+        "support-059",
+        "support-095",
+        "support-052",
         "support-054",
         "support-202"
       ],
       "cardNames": [
-        "放っておけない気になる子",
         "もうすぐ本番ですね",
-        "よくやったな、倉本。",
-        "なぜこんなところにッ！？",
+        "いつも頑張ってるね。",
+        "あっちも行きたいですわ！",
+        "おい、来てやったぞ！",
         "いつまでも続けばいいのに",
         "ふわふわでワクワク"
       ],
       "confidence": "source-listed",
-      "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=1984.2142.1960.2049.1993.215&idol=2902",
-      "sourceNote": "秦谷美鈴の評価ページ内「おすすめサポカ編成（HIF）」を参照。"
+      "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/deck-simulator/?deck=2142.1975.1857.2002.1993.215&idol=2968",
+      "note": "攻略ページ掲載の理想編成。"
     }
   ]
 };
