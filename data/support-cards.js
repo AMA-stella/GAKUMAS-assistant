@@ -12,84 +12,171 @@ window.GAKUMAS_DATA.supportCards=[
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/warewarenifukanouhanai/",
     "verifiedAt": "2026-12-26",
     "effect": "やる気効果のスキルカード獲得時、Vo700以上でVo+20・体力回復5（2回）",
-    "pItem": "極秘ミッションメモ"
+    "pItem": "極秘ミッションメモ",
+    "pItemEffect": "やる気効果のスキルカード獲得時、Vo700以上でVo+20・体力回復5（2回）",
+    "abilities": [
+      "初期Vo+65",
+      "Vo SPレッスン発生率+21%",
+      "スキルカードサポート発生率+100%",
+      "Vo SPレッスン終了時Vo+13",
+      "授業・営業終了時Vo+5",
+      "イベントによるパラメータ上昇+100%"
+    ],
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/warewarenifukanouhanai/"
   },
   {
     "id": "support-002",
     "name": "いたずらチャンス♪",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
+    "type": "ダンス",
+    "plan": "ロジック",
+    "rarity": "SSR",
+    "acquisition": "フェス限定",
     "source": "学マス徹底攻略 サポートカード一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2026-12-26",
+    "pItem": "好き放題アレンジ♪",
+    "pItemEffect": "ダンスSPレッスン終了時、Pポイント200以上でDa+35・スキルカード削除・Rスキルカード獲得（2回）",
+    "abilities": [
+      "Daパラメータボーナス+8.5%",
+      "Da SPレッスン終了時Da+17",
+      "スキルカードサポート発生率+100%",
+      "スキルカード削除時Da+20（4回）",
+      "やる気効果のスキルカード獲得時Da+4",
+      "イベントによるパラメータ上昇+100%"
+    ],
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/itazurachansu/"
   },
   {
     "id": "support-003",
     "name": "いらっしゃい、りんちゃん",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
+    "type": "ビジュアル",
+    "plan": "ロジック",
+    "rarity": "SSR",
+    "acquisition": "恒常",
     "source": "学マス徹底攻略 サポートカード一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2026-12-18",
+    "pItem": "ぴったり手土産",
+    "pItemEffect": "ロジックのスキルカード獲得時、Vi400以上でVi+30・Pポイント+10（2回）",
+    "abilities": [
+      "Viパラメータボーナス+8.5%",
+      "Vi SPレッスン終了時Vi+17",
+      "スキルカードサポート発生率+100%",
+      "スキルカード強化時Vi+4",
+      "活動支給・差し入れ選択時Vi+17",
+      "イベントによるパラメータ上昇+100%"
+    ],
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/irasshai-rinchan/"
   },
   {
     "id": "support-004",
     "name": "足を引っ張るなよ",
-    "type": "未確認",
+    "type": "ダンス",
     "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
+    "rarity": "SSR",
+    "acquisition": "配布",
     "source": "学マス徹底攻略 サポートカード一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2026-12-18",
+    "pItem": "協力シューティング",
+    "pItemEffect": "相談選択時、Da400以上でDa+20・体力回復3（2回）",
+    "abilities": [
+      "初期Da+65（無凸+52）",
+      "Da SPレッスン発生率+21%（無凸+14%）",
+      "スキルカードサポート発生率+100%（無凸+66.1%）",
+      "温存スキルカード8枚以上でスキルカード獲得時Da+16（4回）",
+      "活動支給・差し入れ選択時Da+12",
+      "イベントによるパラメータ上昇+100%"
+    ],
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/ashiohipparunayo/"
   },
   {
     "id": "support-005",
     "name": "次はボクの番や！",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
+    "type": "ボーカル",
+    "plan": "センス",
+    "rarity": "SSR",
+    "acquisition": "ユニット限定",
     "source": "学マス徹底攻略 サポートカード一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2026-12-18",
+    "skillCard": "勝たしてもらうで！",
+    "skillCardEffect": "集中+5、メンタルカード2回使用ごとに集中強化10%（2ターン・3回）",
+    "abilities": [
+      "Voパラメータボーナス+8.5%",
+      "トラブルカード所持時スキルカード強化でVo+28（3回）",
+      "スキルカードサポート発生率+100%",
+      "Vo SPレッスン終了時Vo+17",
+      "活動支給・差し入れ選択時Vo+17",
+      "イベントによるパラメータ上昇+100%"
+    ],
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/tsugihabokunobanya/"
   },
   {
     "id": "support-006",
     "name": "お嬢様、失礼いたします",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
+    "type": "ボーカル",
+    "plan": "センス",
+    "rarity": "SSR",
+    "acquisition": "恒常",
     "source": "学マス徹底攻略 サポートカード一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2026-12-18",
+    "pItem": "お嬢様おでかけセット",
+    "pItemEffect": "集中効果のスキルカード獲得時、Vo900以上でPポイント+20・Vo+20（3回）",
+    "abilities": [
+      "初期Vo+65（無凸+52）",
+      "Vo SPレッスン発生率+28%（無凸+21%）",
+      "スキルカードサポート発生率+100%（無凸+66.1%）",
+      "Vo SPレッスン終了時Vo+17",
+      "集中カード8枚以上でスキルカード獲得時Vo+22（4回）",
+      "イベントによるパラメータ上昇+100%"
+    ],
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/ojousama-shitsureiitashimasu/"
   },
   {
     "id": "support-007",
     "name": "こんな写真もありますわ",
-    "type": "未確認",
+    "type": "ボーカル",
     "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
+    "rarity": "SSR",
+    "acquisition": "配布",
     "source": "学マス徹底攻略 サポートカード一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2026-12-18",
+    "pItem": "仲良しアルバム",
+    "pItemEffect": "活動支給・差し入れ選択時、Vo400以上でVo+20・体力回復3（2回）",
+    "abilities": [
+      "初期Vo+65（無凸+52）",
+      "Vo SPレッスン発生率+21%（無凸+14%）",
+      "スキルカードサポート発生率+100%（無凸+66.1%）",
+      "活動支給・差し入れ選択時Vo+12",
+      "SSRスキルカード獲得時Vo+5",
+      "イベントによるパラメータ上昇+100%"
+    ],
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/konnashashinmoarimasuwa/"
   },
   {
     "id": "support-008",
     "name": "みんなも読んでみてっ！",
-    "type": "未確認",
-    "plan": "未確認",
-    "rarity": "未確認",
-    "acquisition": "未確認",
+    "type": "ボーカル",
+    "plan": "ロジック",
+    "rarity": "SSR",
+    "acquisition": "フェス限定",
     "source": "学マス徹底攻略 サポートカード一覧",
     "sourceUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/",
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2026-12-21",
+    "pItem": "過激め？チョイス",
+    "pItemEffect": "ロジックのスキルカード獲得時、Vo900以上でVo+25・ランダムなスキルカードを強化（2回）",
+    "abilities": [
+      "Voパラメータボーナス+8.5%（無凸+6.5%）",
+      "Vo SPレッスン発生率+28%（無凸+21%）",
+      "スキルカードサポート発生率+100%（無凸+66.1%）",
+      "Vo SPレッスン終了時Vo+17",
+      "スキルカード削除時Vo+20（4回）",
+      "イベントによるパラメータ上昇+100%"
+    ],
+    "detailUrl": "https://sakigames.jp/gakuen-idolmaster/support-card/minnamoyondemite/"
   },
   {
     "id": "support-009",
