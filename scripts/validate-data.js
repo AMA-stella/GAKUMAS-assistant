@@ -254,6 +254,8 @@ assert.equal(filterHistoryRecords(searchableHistory,"白線").length,1);
 assert.equal(filterHistoryRecords(searchableHistory,"").length,3);
 assert.equal(filterHistoryRecords(searchableHistory,"not found").length,0);
 
+assert.ok(appSource.includes("const all=rows,avg=all.length"),"history analytics must use the same filtered records as the visible history list");
+assert.ok(appSource.includes("絞り込み結果の統計"),"history analytics heading must describe filtered scope");
 const historyDateStart=appSource.indexOf("function filterHistoryDateRange(");
 const historyDateEnd=appSource.indexOf("\nfunction filterHistoryRecords(",historyDateStart);
 assert.ok(historyDateStart>=0&&historyDateEnd>historyDateStart,"history date-range helper must exist");
