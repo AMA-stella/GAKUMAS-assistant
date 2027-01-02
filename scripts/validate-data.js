@@ -253,3 +253,16 @@ assert.equal(filterHistoryRecords(searchableHistory,"Vo").length,1);
 assert.equal(filterHistoryRecords(searchableHistory,"白線").length,1);
 assert.equal(filterHistoryRecords(searchableHistory,"").length,3);
 assert.equal(filterHistoryRecords(searchableHistory,"not found").length,0);
+
+const historyDateStart=appSource.indexOf("function filterHistoryDateRange(");
+const historyDateEnd=appSource.indexOf("\nfunction filterHistoryRecords(",historyDateStart);
+assert.ok(historyDateStart>=0&&historyDateEnd>historyDateStart,"history date-range helper must exist");
+const filterHistoryDateRange=vm.runInNewContext(appSource.slice(historyDateStart,historyDateEnd)+"\nfilterHistoryDateRange",{});
+const datedHistory=[{id:"old",date:"2026-12-31"},{id:"today",date:"2027-01-02"},{id:"future",date:"2027-01-03"},{id:"missing"}];
+assert.deepEqual(JSON.parse(JSON.stringify(filterHistoryDateRange(datedHistory,"2027-01-02","2027-01-02"))),[datedHistory[1]],"date range includes both boundary dates");
+assert.deepEqual(JSON.parse(JSON.stringify(filterHistoryDateRange(datedHistory,"2027-01-02",""))),[datedHistory[1],datedHistory[2]],"start-only filter");
+assert.deepEqual(JSON.parse(JSON.stringify(filterHistoryDateRange(datedHistory,"","2026-12-31"))),[datedHistory[0]],"end-only filter");
+assert.deepEqual(JSON.parse(JSON.stringify(filterHistoryDateRange(datedHistory,"2027-01-04","2027-01-01"))),[],"reversed range safely returns no records");
+assert.equal(filterHistoryDateRange(datedHistory,"","").length,4,"empty range preserves all entries");
+assert.ok(appSource.includes('id="historyStartDate"')&&appSource.includes('id="historyEndDate"'),"history view exposes date controls");
+assert.ok(appSource.includes("buildHistoryCsvRows(rows)"),"CSV export uses filtered rows");
