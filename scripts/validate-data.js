@@ -237,3 +237,19 @@ assert.equal(JSON.parse(importSaved).plv,10);
 const importFailureState={history:[{id:"safe"}],plv:10};
 assert.throws(()=>commitHistoryCsvImport(importDraft,importFailureState,{setItem(){throw Error("quota")}},"key"),/quota/);
 assert.equal(importFailureState.history[0].id,"safe","storage failure must not mutate history");
+
+const historyFilterStart=appSource.indexOf("function filterHistoryRecords(");
+const historyFilterEnd=appSource.indexOf("\nfunction history()",historyFilterStart);
+assert.ok(historyFilterStart>=0&&historyFilterEnd>historyFilterStart,"history search helper must exist");
+const filterHistoryRecords=vm.runInNewContext(appSource.slice(historyFilterStart,historyFilterEnd)+"\nfilterHistoryRecords",{});
+const searchableHistory=[
+{id:"a1",date:"2027-01-02",idol:"花海咲季",pIdol:"桜フォト",scenario:"N.I.A",rank:"SSS",memo:"初めての成功"},
+{id:"a2",date:"2026-12-20",idol:"月村手毬",pIdol:"白線",scenario:"初",rank:"A",memo:"Vo特化"},
+{id:"a3",date:"2026-12-01",idol:"花海咲季",pIdol:"別衣装",scenario:"初",rank:"S",memo:"お気に入り"}
+];
+assert.equal(filterHistoryRecords(searchableHistory,"咲季").length,2);
+assert.equal(filterHistoryRecords(searchableHistory,"咲季 SSS").length,1,"multiple search terms must all match");
+assert.equal(filterHistoryRecords(searchableHistory,"Vo").length,1);
+assert.equal(filterHistoryRecords(searchableHistory,"白線").length,1);
+assert.equal(filterHistoryRecords(searchableHistory,"").length,3);
+assert.equal(filterHistoryRecords(searchableHistory,"not found").length,0);
